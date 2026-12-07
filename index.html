@@ -1,0 +1,1230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="World History midterm study site: Medieval Europe, the Islamic world, Renaissance and Reformation, and exploration, with a 2-hour review, practice tests, flashcards and a mock midterm.">
+<title>World History Midterm</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Gochi+Hand&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: sticky tab bar over a single 860px reading column; same marker-blue + red-pen system as the other study sites */
+:root{
+  --paper:#F4F6F9; --card:#FFFFFF; --ink:#141C2E; --muted:#596379; --line:#D8DEE8; --tint:#E8EDFB;
+  --marker:#1C3BD4; --redpen:#D3263A; --heat:#C25A0B; --good:#1C8048; --goodbg:#E3F4EA; --bad:#B4232F; --badbg:#FBE6E8; --warn:#9A6408; --warnbg:#FBF1DC;
+  --bar:#8C99B3;
+  --f-display:"Bricolage Grotesque", "Avenir Next", system-ui, sans-serif;
+  --f-body:"Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+  --f-mono:"JetBrains Mono", ui-monospace, Menlo, monospace;
+  --f-hand:"Gochi Hand", "Comic Sans MS", cursive;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#0E131E; --card:#161D2B; --ink:#E5E9F1; --muted:#9BA5B9; --line:#2A3448; --tint:#1A2442;
+  --marker:#8AA1FF; --redpen:#FF7185; --heat:#FF9A4D; --good:#5FD093; --goodbg:#11291D; --bad:#FF7F8A; --badbg:#2E1418; --warn:#E8B55A; --warnbg:#2B2112;
+  --bar:#6C7894; color-scheme:dark }}
+:root[data-theme="dark"]{
+  --paper:#0E131E; --card:#161D2B; --ink:#E5E9F1; --muted:#9BA5B9; --line:#2A3448; --tint:#1A2442;
+  --marker:#8AA1FF; --redpen:#FF7185; --heat:#FF9A4D; --good:#5FD093; --goodbg:#11291D; --bad:#FF7F8A; --badbg:#2E1418; --warn:#E8B55A; --warnbg:#2B2112;
+  --bar:#6C7894; color-scheme:dark }
+
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.6;margin:0}
+.wrap{max-width:860px;margin:0 auto;padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:24px 80px}
+h1,h2,h3{font-family:var(--f-display);line-height:1.15;text-wrap:balance;margin:0}
+h1{font-size:clamp(30px,6vw,46px);font-weight:800;letter-spacing:-.02em}
+h2{font-size:28px;font-weight:800;letter-spacing:-.01em}
+h3{font-size:20px;font-weight:600}
+p{margin:0}
+.mono,code{font-family:var(--f-mono);font-size:.9em}
+.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.hand{font-family:var(--f-hand);color:var(--redpen);font-size:1.25em;line-height:1.2}
+.muted{color:var(--muted)}
+a{color:var(--marker)}
+:focus-visible{outline:3px solid var(--marker);outline-offset:2px;border-radius:4px}
+
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--paper)}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--paper);border-bottom:1px solid var(--line)}
+.bar-in{max-width:860px;margin:0 auto;padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.bar-in::-webkit-scrollbar{display:none}
+.tab{flex:none;border:0;background:none;color:var(--muted);font:700 15px var(--f-body);padding:14px 12px 12px;border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap}
+.tab .n{font-family:var(--f-mono);font-weight:400;font-size:12px;margin-right:6px;opacity:.8}
+.tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--marker)}
+.tab:hover{color:var(--ink)}
+
+.stack{display:flex;flex-direction:column;gap:20px}
+.panel{display:flex;flex-direction:column;gap:28px} .panel[hidden]{display:none}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px}
+.lede{font-size:19px;max-width:62ch}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.grid2>*{min-width:0}
+
+.btn{font:700 15px var(--f-body);border-radius:8px;padding:10px 16px;cursor:pointer;border:2px solid var(--marker);background:var(--marker);color:var(--card)}
+.btn.ghost{background:transparent;color:var(--marker)}
+
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;border-left:3px solid var(--line);margin-left:10px}
+.steps li{position:relative;padding:0 0 22px 26px}
+.steps li::before{content:attr(data-n);position:absolute;left:-15px;top:0;width:27px;height:27px;border-radius:50%;background:var(--card);border:3px solid var(--marker);color:var(--marker);font:700 13px var(--f-mono);display:grid;place-items:center}
+.steps li.red::before{border-color:var(--redpen);color:var(--redpen)}
+.steps .time{font-family:var(--f-mono);font-size:13px;color:var(--muted)}
+.steps h3{margin-bottom:4px}
+
+.topic a{flex:1;text-decoration:none;color:inherit;cursor:pointer} .topic a b{color:var(--marker)} .topic a:hover b{text-decoration:underline} .brow a{color:var(--marker);font-weight:700;text-decoration:none} .brow a:hover{text-decoration:underline} .topics{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px}
+.topic{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;background:var(--card);border:1px solid var(--line);border-radius:8px}
+.topic input{margin-top:6px;width:18px;height:18px;accent-color:var(--marker);flex:none}
+.topic b{display:block}
+.topic span{font-size:15px;color:var(--muted)}
+
+.toc{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:700 14px var(--f-body);text-decoration:none;color:var(--marker);background:var(--tint);padding:6px 12px;border-radius:999px}
+.sec{display:flex;flex-direction:column;gap:14px;scroll-margin-top:70px;padding-top:12px;border-top:2px solid var(--line)}
+.sec>h2 .num{font-family:var(--f-mono);font-size:15px;color:var(--redpen);font-weight:600;display:block;margin-bottom:4px;letter-spacing:.04em}
+.sec ul,.sec ol{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:6px}
+.must{background:var(--tint);border-radius:8px;padding:14px 16px}
+.must>b:first-child{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--marker);margin-bottom:6px}
+.trap{border:2px dashed var(--redpen);border-radius:8px;padding:12px 16px}
+.trap b:first-child{color:var(--redpen)}
+.eq{font-family:var(--f-mono);font-size:17px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 16px;overflow-x:auto;white-space:nowrap}
+.eq .hi{color:var(--marker);font-weight:600}
+.eq.wrap-ok{white-space:normal}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);background:var(--paper)}
+tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+.fig{display:flex;flex-wrap:wrap;gap:16px;justify-content:flex-start}
+.fig figure{margin:0;display:flex;flex-direction:column;gap:6px;align-items:center;min-width:0}
+.fig figcaption{font-size:14px;color:var(--muted);text-align:center;max-width:300px}
+svg{max-width:100%;height:auto}
+details.work{background:var(--card);border:1px solid var(--line);border-radius:8px}
+details.work summary{cursor:pointer;padding:12px 16px;font-weight:700}
+details.work>div{padding:0 16px 14px;display:flex;flex-direction:column;gap:8px}
+.ans{font-family:var(--f-mono);font-weight:600;color:var(--good)}
+
+.q{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;display:flex;flex-direction:column;gap:12px}
+.q .qh{display:flex;gap:10px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+.q .qn{font-family:var(--f-mono);font-weight:600;color:var(--marker)}
+.q .tag{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.q .stem{font-weight:700}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opts.pics{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:8px;cursor:pointer;min-width:0}
+.opt input{margin-top:5px;accent-color:var(--marker);flex:none}
+.opt:has(input:checked){border-color:var(--marker);background:var(--tint)}
+.opt.right{border-color:var(--good);background:var(--goodbg)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.numin{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.numin input{font:600 17px var(--f-mono);width:150px;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--paper);color:var(--ink)}
+.builder{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.builder label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:700;color:var(--muted)}
+.builder select,.builder input{font:600 16px var(--f-mono);padding:7px 8px;border-radius:8px;border:1px solid var(--line);background:var(--paper);color:var(--ink)}
+textarea{width:100%;min-height:90px;font:16px var(--f-body);padding:10px;border-radius:8px;border:1px solid var(--line);background:var(--paper);color:var(--ink);resize:vertical}
+.fb{border-radius:8px;padding:10px 14px;font-size:15px}
+.fb.ok{background:var(--goodbg);border-left:4px solid var(--good)}
+.fb.no{background:var(--badbg);border-left:4px solid var(--bad)}
+.fb.info{background:var(--tint);border-left:4px solid var(--marker)}
+.fb b{display:block}
+.points{display:flex;flex-direction:column;gap:6px;margin-top:6px}
+.points label{display:flex;gap:8px;align-items:flex-start;font-size:15px}
+.points input{margin-top:4px;accent-color:var(--good)}
+.part-h{display:flex;flex-direction:column;gap:6px;padding-top:8px}
+.score{display:flex;flex-wrap:wrap;gap:12px}
+.score .s{flex:1 1 150px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.score .s .v{font:800 34px var(--f-display);font-variant-numeric:tabular-nums}
+.score .s .l{font-size:13px;color:var(--muted)}
+.bars{display:flex;flex-direction:column;gap:8px}
+.brow{display:grid;grid-template-columns:minmax(120px,200px) 1fr 52px;gap:10px;align-items:center;font-size:14px}
+.brow .track{height:10px;background:var(--line);border-radius:5px;overflow:hidden}
+.brow .fill{height:100%;border-radius:5px}
+.brow .pct{font-family:var(--f-mono);text-align:right}
+.timer{font:600 15px var(--f-mono);color:var(--muted)}
+
+.fc-wrap{display:flex;flex-direction:column;gap:14px}
+.fc{min-height:240px;perspective:1200px;cursor:pointer;border:0;background:none;padding:0;text-align:inherit;color:inherit;font:inherit}
+.fc-in{position:relative;width:100%;min-height:240px;transition:transform .45s;transform-style:preserve-3d}
+.fc.flip .fc-in{transform:rotateY(180deg)}
+.fc-face{position:absolute;inset:0;backface-visibility:hidden;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.fc-face.back{transform:rotateY(180deg);border-color:var(--marker)}
+.fc-face .big{font:700 22px var(--f-display);text-wrap:balance}
+@media (prefers-reduced-motion: reduce){.fc-in{transition:none}}
+@media (max-width:520px){body{font-size:16px}.brow{grid-template-columns:1fr 52px}.brow .track{grid-column:1/-1;grid-row:2}}
+
+.tl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;border-left:3px solid var(--line);margin-left:6px}
+.tl li{position:relative;padding:0 0 14px 22px;display:flex;flex-direction:column;gap:2px}
+.tl li::before{content:"";position:absolute;left:-8px;top:7px;width:13px;height:13px;border-radius:50%;background:var(--card);border:3px solid var(--marker)}
+.tl b{font-family:var(--f-mono);font-size:14px;color:var(--redpen)}
+.defs{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:6px 16px;font-size:15px}
+.defs b{font-family:var(--f-mono);color:var(--marker);margin-right:6px}
+.matchgrid,.sortgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:8px}
+.mrow,.srow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;font-weight:700;min-width:0}
+.mrow select{font:600 16px var(--f-mono);padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--paper);color:var(--ink)}
+.mrow.right,.srow.right{border-color:var(--good);background:var(--goodbg)}
+.mrow.wrong,.srow.wrong{border-color:var(--bad);background:var(--badbg)}
+.seg{display:flex;gap:4px;flex:none}
+.seg label{cursor:pointer}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg span{display:block;font:700 13px var(--f-body);padding:5px 9px;border-radius:6px;border:1px solid var(--line);color:var(--muted)}
+.seg input:checked+span{background:var(--marker);border-color:var(--marker);color:var(--card)}
+.seg input:focus-visible+span{outline:3px solid var(--marker);outline-offset:2px}
+.fc,.fc-in{min-height:260px}
+@media (max-width:620px){
+  .tw.cards{border:0;background:none;overflow:visible}
+  .tw.cards table,.tw.cards tbody,.tw.cards tr,.tw.cards td{display:block;width:auto}
+  .tw.cards thead{display:none}
+  .tw.cards tr{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 0;margin-bottom:10px}
+  .tw.cards td{border:0;padding:5px 14px}
+  .tw.cards td[data-l]:not([data-l=""])::before{content:attr(data-l);display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+}
+.qpill{position:fixed;right:16px;bottom:16px;z-index:20;border:0;cursor:pointer;background:var(--marker);color:var(--card);font:700 14px var(--f-body);padding:10px 16px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25)}.qpill[hidden]{display:none}.steps li.now::before{background:var(--marker);color:var(--card)}.steps li.now h3{color:var(--marker)}.steps .go{margin-top:8px}.sheet{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}.sheet>.card{display:flex;flex-direction:column;gap:8px;padding:16px;min-width:0}.sheet h3 .num{font-family:var(--f-mono);font-size:13px;color:var(--redpen);margin-right:6px}.sheet ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px;font-size:15.5px}.sheet .must,.sheet .trap{font-size:15px;padding:10px 12px}.sheet .more{font-size:14px;font-weight:700;text-decoration:none}.btn.sm{padding:6px 12px;font-size:14px}
+.unit-h{font:800 15px var(--f-body);letter-spacing:.1em;text-transform:uppercase;color:var(--redpen);margin-top:8px}
+.sortgrid.wide{grid-template-columns:1fr}
+.sortgrid.wide .srow{flex-wrap:wrap}
+.seg{flex-wrap:wrap}
+.sortgrid.wide .seg{flex:1 1 100%;min-width:0}
+#fcUnits{gap:8px}
+</style>
+
+<nav class="bar" aria-label="Sections">
+  <div class="bar-in" role="tablist">
+    <button class="tab" role="tab" data-tab="quick"><span class="n">★</span>2-hour review</button>
+    <button class="tab" role="tab" data-tab="plan"><span class="n">0</span>Study plan</button>
+    <button class="tab" role="tab" data-tab="pre"><span class="n">1</span>Pre-test</button>
+    <button class="tab" role="tab" data-tab="guide"><span class="n">2</span>Study guide</button>
+    <button class="tab" role="tab" data-tab="cards"><span class="n">3</span>Flashcards</button>
+    <button class="tab" role="tab" data-tab="post"><span class="n">4</span>Post-test</button>
+    <button class="tab" role="tab" data-tab="exam"><span class="n">5</span>Mock midterm</button>
+  </div>
+</nav>
+
+<main class="wrap">
+<div id="qPill" class="qpill" role="status" hidden></div>
+
+<!-- ================= QUICK ================= -->
+<section class="panel" data-panel="quick" hidden>
+  <div class="stack">
+    <span class="eyebrow">World History (H) · Midterm · Units 1–4</span>
+    <h1>The midterm in 2 hours</h1>
+    <p class="lede">Four units, one plan. Start the timer and it tells you which step you're on, even when you switch tabs.</p>
+    <div class="row"><button class="btn" id="qTimerBtn">Start 2-hour timer</button><span class="timer" id="qTimer">Not started</span></div>
+  </div>
+  <ol class="steps" id="qSteps">
+    <li data-n="1"><h3>Take the pre-test</h3><p class="time">0:00–0:12 · 12 min</p><p>20 questions across all four units. Note which topics you miss.</p><button class="btn sm go" data-go="pre">Open the pre-test</button></li>
+    <li data-n="2"><h3>Read the study sheet below</h3><p class="time">0:12–0:57 · 45 min</p><p>About 11 minutes per unit. Spend extra time on topics you missed, and say each "Know cold" line out loud.</p></li>
+    <li data-n="3"><h3>Flashcards</h3><p class="time">0:57–1:17 · 20 min</p><p>Run the deck once. Names and dates are the easiest points to lose.</p><button class="btn sm go" data-go="cards">Open flashcards</button></li>
+    <li data-n="4" class="red"><h3>Mock midterm</h3><p class="time">1:17–1:52 · 35 min</p><p>Do Parts I–III, then write one short answer and outline the essay. Compare with the model answers.</p><button class="btn sm go" data-go="exam">Open the mock midterm</button></li>
+    <li data-n="5"><h3>Final review, then sleep</h3><p class="time">1:52–2:00 · 8 min</p><p>Reread the timeline and the traps at the bottom of this page.</p></li>
+  </ol>
+
+  <div class="stack"><h2>The study sheet</h2>
+  <h3 class="unit-h">Unit 1 · Medieval Europe</h3>
+  <div class="sheet">
+    <div class="card"><h3><span class="num">1</span>Fall of Rome → Franks → Charlemagne</h3><ul>
+      <li>Rome falls in <b>476</b>. Trade breaks down, cities empty out, people move to the countryside, and learning declines (only clergy can read).</li>
+      <li>Middle Ages: <b>Early 500–1000</b>, <b>High 1000–1300</b>, <b>Late 1300–1500</b>. Roots: Rome + the Church + Germanic customs.</li>
+      <li><b>Clovis</b> (Franks) converts to Christianity (496) and allies with the Church. <b>Charles Martel</b> stops the Muslim advance at <b>Tours (732)</b>.</li>
+      <li><b>Charlemagne</b> reunites much of the old empire. <b>Pope Leo III</b> crowns him Emperor of the Romans on Christmas <b>800</b>. He revives learning (Aachen, Alcuin) and sends out <i>missi dominici</i>.</li></ul>
+      <div class="must"><b>Know cold</b>Why the 800 crowning matters: it united the Christian West, made the pope a political power, and angered the Byzantine emperor (widening the East–West split).</div>
+      <a class="more" href="#s-fall" data-jump="s-fall">Full section →</a></div>
+    <div class="card"><h3><span class="num">2</span>Feudalism, manors, the Church</h3><ul>
+      <li>Invasions by <b>Vikings, Magyars, Muslims</b> → <b>feudalism</b>: lords grant <b>fiefs</b> to <b>vassals</b> for loyalty and military service (40 days a year).</li>
+      <li>Pyramid: <b>King → Nobles/Lords → Knights → Peasants/Serfs</b> (serfs were 80–90% of people).</li>
+      <li><b>Manor</b> = the economic side. The lord gives housing, land, and protection; serfs farm, work, and hand over part of the grain.</li>
+      <li>Church: <b>tithe</b> (1/10), sacraments, canon law, <b>excommunication</b>, <b>interdict</b>. <b>Benedictine Rule</b>: obedience, poverty, chastity. Monks copied manuscripts.</li>
+      <li><b>Lay investiture</b>: Henry IV vs. Pope Gregory VII → <b>Concordat of Worms (1122)</b>.</li></ul>
+      <a class="more" href="#s-feudal" data-jump="s-feudal">Full section →</a></div>
+    <div class="card"><h3><span class="num">3</span>Crusades and Reconquista</h3><ul>
+      <li><b>Pope Urban II</b> calls the First Crusade in <b>1095</b> to retake Jerusalem ("Deus vult," sins forgiven).</li>
+      <li>Crusaders take Jerusalem in <b>1099</b> (massacre). <b>Saladin</b> retakes it in <b>1187</b>. The 3rd Crusade (Richard I) fails. The 4th <b>sacks Constantinople (1204)</b>. <b>Acre</b> falls in <b>1291</b>.</li>
+      <li>Effects: Christian–Muslim hatred and attacks on Jews; more trade and a money economy (serfdom weakens); stronger kings; a wider worldview (Marco Polo); learning from the Muslim world.</li>
+      <li><b>Reconquista</b> ends when <b>Granada falls in 1492</b>. The <b>Inquisition</b> targets heretics, and Jews and Muslims are expelled (1492).</li></ul>
+      <a class="more" href="#s-crusades" data-jump="s-crusades">Full section →</a></div>
+    <div class="card"><h3><span class="num">4</span>Magna Carta, Black Death, 100 Years' War</h3><ul>
+      <li><b>Magna Carta (1215)</b>: nobles force <b>King John</b> to accept limits. The king must obey the law, there is no taxation without consent, and people get a fair trial (habeas corpus). This leads to <b>Parliament</b>.</li>
+      <li>English <b>common law</b> (Henry II): built from custom and court rulings.</li>
+      <li><b>Black Death (1347–51)</b>: from Asia along trade routes, carried by fleas on rats. It kills about <b>1/3 of Europe</b>, so serfs can demand wages. Jews were blamed, and the Church lost prestige.</li>
+      <li><b>Hundred Years' War (1337–1453)</b>, England vs. France: the <b>longbow</b>, then <b>Joan of Arc (1429)</b> and the cannon. Knights and feudalism fade.</li></ul>
+      <a class="more" href="#s-late" data-jump="s-late">Full section →</a></div>
+  </div>
+
+  <h3 class="unit-h">Unit 2 · Medieval Islamic World</h3>
+  <div class="sheet">
+    <div class="card"><h3><span class="num">5</span>Rise of Islam</h3><ul>
+      <li>The Arabian Peninsula is a <b>bridge</b> between Africa, Asia, and Europe. Bedouins were nomads organized in clans, and <b>Mecca</b> (with the Ka'aba and its idols) was a trade and pilgrimage hub.</li>
+      <li><b>Muhammad</b>: born in Mecca around <b>570</b> into the <b>Banu Quraysh</b> tribe. He married Khadijah. Around <b>610</b> the angel Gabriel brought him revelations.</li>
+      <li>The Quraysh rejected him, so he made the <b>Hijra</b> to Medina in <b>622</b> (year 1 of the Islamic calendar). He returned to conquer Mecca in <b>630</b> after the Treaty of Hudaybiyya broke down, and the idols were destroyed. He died in <b>632</b>.</li>
+      <li><b>Five Pillars</b>: Shahada (faith), Salat (prayer 5×), Zakat (alms), Sawm (Ramadan fast), Hajj (pilgrimage).</li></ul>
+      <div class="must"><b>Know cold</b>Muslims trace Muhammad to <b>Abraham through Ishmael</b>. Judaism, Christianity, and Islam are all Abrahamic faiths.</div>
+      <a class="more" href="#s-rise" data-jump="s-rise">Full section →</a></div>
+    <div class="card"><h3><span class="num">6</span>Caliphs, Sunni vs. Shia, spread</h3><ul>
+      <li>No heir. <b>Abu Bakr</b> became the first caliph, and his supporters became the <b>Sunni</b> (the majority). The <b>Shia</b> wanted <b>Ali</b> (Muhammad's cousin and son-in-law).</li>
+      <li>The four <b>Rightly Guided Caliphs</b>: Abu Bakr, Umar, Uthman, Ali. Shia reject the first three. <b>Karbala (680)</b>: Ali's son Husayn is killed, which deepens the split.</li>
+      <li>Fast spread: Bedouin armies, weak Byzantine and Persian empires, jizya tax incentives, a message of equality. It stopped at Tours (732).</li>
+      <li><b>Dhimmi</b> ("People of the Book," meaning Jews and Christians) could practice their faith but paid the <b>jizya</b> and were not equal to Muslims. Treatment varied by ruler.</li></ul>
+      <a class="more" href="#s-spread" data-jump="s-spread">Full section →</a></div>
+    <div class="card"><h3><span class="num">7</span>Golden Age, Jewish life, Mongols</h3><ul>
+      <li><b>Baghdad</b> (Abbasids, 762): round city with 3 walls and 4 gates between the Tigris and Euphrates. Its <b>House of Wisdom</b> translated and advanced Greek, Persian, and Indian learning (algebra, astronomy, medicine).</li>
+      <li>Also <b>Cordoba</b> and <b>Cairo</b>. Paper came from China. Travel tools: the <b>astrolabe</b>, compass, pilot charts, observatories. Travelers: Ibn Battuta, al-Idrisi, Ibn Fadlan.</li>
+      <li><b>Jewish life</b>: real opportunities (Golden Age of Spain, viziers, scholars) but second-class dhimmi status and periodic persecution (Granada 1066, the Almohads).</li>
+      <li><b>Mongols destroy Baghdad in 1258</b>: libraries thrown in the Tigris, ending the Abbasid Golden Age.</li></ul>
+      <a class="more" href="#s-golden" data-jump="s-golden">Full section →</a></div>
+  </div>
+
+  <h3 class="unit-h">Unit 3 · Renaissance and Reformation</h3>
+  <div class="sheet">
+    <div class="card"><h3><span class="num">8</span>Why the Renaissance began in Italy</h3><ul>
+      <li>"Rebirth" of Greek and Roman learning, starting in Italy around <b>1350</b>.</li>
+      <li>Why Italy: city-states rich from trade (Venice, Genoa, Florence), trade links from the Crusades, and Byzantine scholars fleeing after <b>1453</b>.</li>
+      <li><b>Florence</b> was Europe's banking center. The <b>Medici</b> (Cosimo, Lorenzo the Magnificent) were the greatest <b>patrons</b>.</li>
+      <li><b>Humanism</b> = focus on human potential and classical learning. <b>Secularism</b> = worldly, not religious, focus. New techniques: <b>linear perspective</b>, realism.</li></ul>
+      <a class="more" href="#s-ren" data-jump="s-ren">Full section →</a></div>
+    <div class="card"><h3><span class="num">9</span>Renaissance people</h3><ul>
+      <li><b>Leonardo</b>: Mona Lisa, Last Supper, notebooks. <b>Michelangelo</b>: Sistine Chapel ceiling, David, Pietà. <b>Raphael</b>: School of Athens. <b>Botticelli</b>: Birth of Venus.</li>
+      <li><b>Dante</b>: Divine Comedy, written in the vernacular. <b>Petrarch</b>: "Father of Humanism." <b>Machiavelli</b>: <i>The Prince</i> ("better feared than loved").</li>
+      <li>Northern Renaissance: <b>Erasmus</b> (<i>In Praise of Folly</i>), <b>Thomas More</b> (<i>Utopia</i>), <b>Shakespeare</b>. The printing press spread ideas.</li></ul>
+      <a class="more" href="#s-figures" data-jump="s-figures">Full section →</a></div>
+    <div class="card"><h3><span class="num">10</span>Reformation and Counter-Reformation</h3><ul>
+      <li>Causes: <b>indulgences</b> (Tetzel), Church wealth and corruption, uneducated clergy, the plague and wars, new science. Early critics: <b>Wycliffe</b> (English Bible) and <b>Hus</b> (burned 1415).</li>
+      <li><b>Luther</b>: <b>95 Theses (1517)</b>. Faith alone; the Bible alone; all equal before God. Excommunicated after burning Pope Leo X's bull. <b>Diet of Worms (1521)</b>. <b>Peace of Augsburg (1555)</b>: each prince chooses his state's religion.</li>
+      <li><b>Calvin</b>: <b>predestination</b>, Geneva theocracy. <b>Knox</b>: Presbyterians. <b>Henry VIII</b>: no annulment, so the <b>Act of Supremacy (1534)</b> and the Church of England. <b>Anabaptists</b>: adult baptism.</li>
+      <li><b>Council of Trent</b> (Counter-Reformation): rejected faith alone and kept Scripture <i>and</i> tradition, reformed abuses, affirmed purgatory.</li></ul>
+      <a class="more" href="#s-ref" data-jump="s-ref">Full section →</a></div>
+  </div>
+
+  <h3 class="unit-h">Unit 4 · Exploration and Colonization</h3>
+  <div class="sheet">
+    <div class="card"><h3><span class="num">11</span>Explorers and conquistadors</h3><ul>
+      <li>Motives: <b>God, Gold, Glory</b> + spices. The Ottomans' capture of Constantinople (1453) blocked overland routes. Tools: <b>caravel</b>, astrolabe, compass.</li>
+      <li>Portugal went east: Dias 1488, da Gama 1498, Cabral 1500. Spain went west: <b>Columbus 1492</b>. <b>Treaty of Tordesillas 1494</b>.</li>
+      <li><b>Cabot</b> (England, 1497) · <b>Vespucci</b> ("New World," map named "America" in 1507) · <b>Magellan</b> (1519–22, first circumnavigation, finished by Elcano).</li>
+      <li><b>Cortés</b> beat the Aztecs in 1521 (allies, smallpox, steel). <b>Pizarro</b> beat the Inca in 1533 (civil war, Atahualpa). <b>Ponce de León</b> reached Florida in 1513.</li></ul>
+      <a class="more" href="#s-explore" data-jump="s-explore">Full section →</a></div>
+    <div class="card"><h3><span class="num">12</span>Columbian Exchange and colonies</h3><ul>
+      <li>To the Old World: corn, potato, tomato, cacao, tobacco, <b>turkey</b>. To the New World: horses, cattle, wheat, rice, <b>sugar, coffee, bananas</b>, <b>smallpox</b>.</li>
+      <li>80–95% of Native peoples died. Potatoes fueled population growth. Sugar drove the slave trade (about 12 million Africans).</li>
+      <li><b>Mercantilism</b> · <b>encomienda</b> · <b>Bartolomé de las Casas</b>.</li></ul>
+      <a class="more" href="#s-exchange" data-jump="s-exchange">Full section →</a></div>
+  </div></div>
+
+  <div class="card stack" style="gap:10px;border-color:var(--redpen)"><h2>Night before / morning of</h2>
+    <p><b>476</b> Rome falls · <b>570</b> Muhammad born · <b>622</b> Hijra · <b>632</b> Muhammad dies · <b>732</b> Tours · <b>762</b> Baghdad founded · <b>800</b> Charlemagne crowned · <b>1095</b> First Crusade · <b>1099</b> Jerusalem taken · <b>1187</b> Saladin · <b>1204</b> Constantinople sacked · <b>1215</b> Magna Carta · <b>1258</b> Mongols sack Baghdad · <b>1337–1453</b> Hundred Years' War · <b>1347</b> Black Death · <b>~1350</b> Renaissance · <b>1453</b> Constantinople falls to the Ottomans · <b>1492</b> Granada, Columbus, Jews expelled from Spain · <b>1517</b> 95 Theses · <b>1521</b> Worms; Tenochtitlan falls · <b>1534</b> Act of Supremacy · <b>1555</b> Peace of Augsburg</p>
+    <p><b>Traps:</b> Sunni chose Abu Bakr and Shia chose Ali · the Magna Carta is 1215, not 1300 (the slide timeline is off) · Luther = faith <i>alone</i>; Calvin = predestination · Henry VIII broke away for an annulment, not theology · the astrolabe measures latitude · the turkey is from the New World</p>
+    <p class="hand">Essay: claim → two specific examples with dates → long-term effect → counterargument.</p>
+  </div>
+</section>
+
+<!-- ================= PLAN ================= -->
+<section class="panel" data-panel="plan" hidden>
+  <div class="stack">
+    <span class="eyebrow">World History (H) · Midterm · Units 1–4</span>
+    <h1>Everything for the midterm</h1>
+    <p class="lede">Built from every World History item on ehillel: the slideshows for all four units, the gallery walks, video and reading assignments, the Islamic civilization packet, review sheets, exit tickets, and the Unit 4 webquest and Columbian Exchange slides.</p>
+  </div>
+  <ol class="steps">
+    <li data-n="1"><h3>Take the pre-test</h3><p class="time">about 12 min</p><p>20 questions, five per unit. Your score shows which units need the most time.</p></li>
+    <li data-n="2"><h3>Work through the study guide</h3><p class="time">2–3 hours over a few days</p><p>Thirteen sections plus a master timeline. Each section ends with your class's own questions and model answers.</p></li>
+    <li data-n="3"><h3>Drill the flashcards</h3><p class="time">20 min, twice</p><p>Dates, people, and vocabulary.</p></li>
+    <li data-n="4"><h3>Take the post-test</h3><p class="time">12 min</p><p>Same topics, new questions, and your before and after scores.</p></li>
+    <li data-n="5" class="red"><h3>Take the mock midterm</h3><p class="time">60–75 min</p><p>Multiple choice, vocabulary, sorting, short answers, and an essay.</p></li>
+    <li data-n="6"><h3>Night before: the 2-hour review tab</h3><p class="time">2 hours</p><p>It condenses everything and has a timer.</p></li>
+  </ol>
+  <div class="stack">
+    <h2>What you need to know</h2>
+    <p class="muted">Click a topic to jump to it in the study guide. Tick the box when you can do it without looking. Your ticks are saved in this browser.</p>
+    <div class="topics" id="topicList"></div>
+  </div>
+  <div class="fb info"><b>Where this came from</b>Unit 1: four slideshows (Origins, Feudalism and the Church, Crusades and Reconquista, Magna Carta/Plague/Hundred Years' War), the Compare and Contrast images, and Gallery Walks Parts 1 and 2. Unit 2: the Rise of Islam and Spread of Islam slides, Empire of Faith video questions, the Culture and Trade packet answer key, Jewish Life Under Islamic Rule, the Islamic Middle Ages Review, and the Mongol exit ticket. Unit 3: Italian Renaissance and Protestant Reformation slides, the Renaissance study packet, project directions, and the Counter-Reformation exit ticket (Council of Trent article). Unit 4: the webquest and Columbian Exchange slides with their linked sources. No midterm review sheet or format is posted, so the mock midterm follows your teacher's review style. One article (jewishrefugees.org.uk) blocked automated reading, so that comparison uses its title and standard history.</div>
+</section>
+
+<!-- ================= PRE ================= -->
+<section class="panel" data-panel="pre" hidden>
+  <div class="stack">
+    <span class="eyebrow">Step 1 · Before studying</span>
+    <h1>Pre-test</h1>
+    <p class="lede">20 questions, five from each unit. No notes. Guessing is fine.</p>
+  </div>
+  <div class="stack" id="preQ"></div>
+  <div class="row"><button class="btn" id="preSubmit">Submit pre-test</button><button class="btn ghost" id="preReset">Start over</button></div>
+  <div class="stack" id="preResult"></div>
+</section>
+
+<!-- ================= GUIDE ================= -->
+<section class="panel" data-panel="guide" hidden>
+  <div class="stack">
+    <span class="eyebrow">Step 2 · Learn it</span>
+    <h1>Study guide</h1>
+    <p class="lede">Each section ends with questions your teacher actually assigned. Answer out loud before opening the model answer.</p>
+    <nav class="toc" aria-label="Guide sections">
+      <a class="chip" href="#s-time" data-jump="s-time">Timeline</a>
+      <a class="chip" href="#s-fall" data-jump="s-fall">1 Rome to Charlemagne</a>
+      <a class="chip" href="#s-feudal" data-jump="s-feudal">2 Feudalism &amp; Church</a>
+      <a class="chip" href="#s-crusades" data-jump="s-crusades">3 Crusades</a>
+      <a class="chip" href="#s-late" data-jump="s-late">4 Magna Carta, Plague, War</a>
+      <a class="chip" href="#s-rise" data-jump="s-rise">5 Rise of Islam</a>
+      <a class="chip" href="#s-spread" data-jump="s-spread">6 Caliphs &amp; spread</a>
+      <a class="chip" href="#s-golden" data-jump="s-golden">7 Golden Age</a>
+      <a class="chip" href="#s-ren" data-jump="s-ren">8 Renaissance</a>
+      <a class="chip" href="#s-figures" data-jump="s-figures">9 Renaissance people</a>
+      <a class="chip" href="#s-ref" data-jump="s-ref">10 Reformation</a>
+      <a class="chip" href="#s-explore" data-jump="s-explore">11 Exploration</a>
+      <a class="chip" href="#s-exchange" data-jump="s-exchange">12 Columbian Exchange</a>
+      <a class="chip" href="#s-essay" data-jump="s-essay">13 Big essays</a>
+      <a class="chip" href="#s-vocab" data-jump="s-vocab">Vocabulary</a>
+    </nav>
+  </div>
+
+  <div class="sec" id="s-time">
+    <h2><span class="num">START HERE</span>Master timeline</h2>
+    <ol class="tl">
+      <li><b>392</b><span>Christianity becomes the official religion of the Roman Empire.</span></li>
+      <li><b>476</b><span>The Western Roman Empire ends, beginning the Middle Ages (Early 500–1000).</span></li>
+      <li><b>496–511</b><span>Clovis converts and unites the Franks, allying with the Church.</span></li>
+      <li><b>~530</b><span>Benedict writes the Benedictine Rule at Monte Cassino.</span></li>
+      <li><b>570 · 610 · 622</b><span>Muhammad is born in Mecca · first revelation · Hijra to Medina (Islamic year 1).</span></li>
+      <li><b>630 · 632</b><span>Muhammad conquers Mecca · Muhammad dies, and Abu Bakr becomes the first caliph.</span></li>
+      <li><b>661 · 680</b><span>Ali is killed and the Umayyads take power · Battle of Karbala (Husayn killed).</span></li>
+      <li><b>691</b><span>The Dome of the Rock is completed in Jerusalem.</span></li>
+      <li><b>732</b><span>Battle of Tours: Charles Martel stops the Muslim advance into Western Europe.</span></li>
+      <li><b>762</b><span>The Abbasids found Baghdad, home of the House of Wisdom.</span></li>
+      <li><b>800</b><span>Pope Leo III crowns Charlemagne Emperor of the Romans.</span></li>
+      <li><b>800s–1000s</b><span>Viking, Magyar, and Muslim raids lead to feudalism.</span></li>
+      <li><b>1066</b><span>A mob massacres the Jews of Granada (vizier Yosef ibn Nagrela).</span></li>
+      <li><b>1095 · 1099</b><span>Urban II calls the First Crusade · crusaders take Jerusalem.</span></li>
+      <li><b>1122</b><span>The Concordat of Worms settles lay investiture.</span></li>
+      <li><b>1187</b><span>Saladin retakes Jerusalem, leading to the Third Crusade (Richard I).</span></li>
+      <li><b>1204</b><span>The Fourth Crusade sacks Christian Constantinople.</span></li>
+      <li><b>1215</b><span>Magna Carta.</span></li>
+      <li><b>1258</b><span>The Mongols destroy Baghdad, ending the Abbasid Golden Age.</span></li>
+      <li><b>1271</b><span>Marco Polo sets out for China.</span></li>
+      <li><b>1291</b><span>Acre falls, the last crusader outpost.</span></li>
+      <li><b>1337–1453</b><span>Hundred Years' War (Joan of Arc in 1429).</span></li>
+      <li><b>1347–1351</b><span>The Black Death kills about a third of Europe.</span></li>
+      <li><b>~1350</b><span>The Renaissance begins in Italy.</span></li>
+      <li><b>1415</b><span>Jan Hus is burned at the stake.</span></li>
+      <li><b>1453</b><span>The Ottomans take Constantinople, and Byzantine scholars flee to Italy.</span></li>
+      <li><b>1492</b><span>Granada falls (end of the Reconquista) · Jews and Muslims expelled from Spain · Columbus sails.</span></li>
+      <li><b>1494</b><span>Treaty of Tordesillas.</span></li>
+      <li><b>1504 · 1508–12 · 1509–11</b><span>Michelangelo's David · Sistine Chapel ceiling · Raphael's School of Athens.</span></li>
+      <li><b>1513</b><span><i>The Prince</i> is written · Ponce de León reaches Florida.</span></li>
+      <li><b>1517</b><span>Luther's 95 Theses.</span></li>
+      <li><b>1519–1522</b><span>Magellan's voyage · Cortés conquers the Aztecs (1521).</span></li>
+      <li><b>1521</b><span>Diet of Worms: Luther is declared an outlaw.</span></li>
+      <li><b>1524–25</b><span>German Peasants' War.</span></li>
+      <li><b>1532–33</b><span>Pizarro captures and executes Atahualpa.</span></li>
+      <li><b>1534</b><span>Henry VIII's Act of Supremacy creates the Church of England.</span></li>
+      <li><b>1545–1563</b><span>Council of Trent (Counter-Reformation).</span></li>
+      <li><b>1555</b><span>Peace of Augsburg.</span></li>
+      <li><b>1559</b><span>Elizabethan Settlement (Anglican Church).</span></li>
+    </ol>
+  </div>
+
+  <!-- 1 -->
+  <div class="sec" id="s-fall">
+    <h2><span class="num">UNIT 1 · SECTION 1</span>From the fall of Rome to Charlemagne</h2>
+    <ul>
+      <li><b>Rome's achievements</b>: roads, aqueducts, sanitation, public baths, Mediterranean trade, and the <b>Pax Romana</b> (about 250 years of peace). Educated people already knew the world was round.</li>
+      <li><b>After 476</b>: trade broke down and money became scarce; cities were abandoned; nobles and townspeople moved to the countryside. Learning declined: Germanic invaders couldn't read, only clergy were literate, and Greek was nearly lost. Latin split into French, Spanish, and other Romance languages.</li>
+      <li><b>Middle Ages</b> (medieval period): <b>Early 500–1000</b>, <b>High 1000–1300</b>, <b>Late 1300–1500</b>. Calling it the "Dark Ages" is outdated. Its roots are the classical heritage of Rome, the Roman Catholic Church, and Germanic customs.</li>
+      <li><b>Germanic kingdoms</b> were held together by family ties and personal loyalty to a chief, not written law, so governing large territories was hard. The <b>Church survived</b> the fall of Rome and gave people order.</li>
+      <li><b>Clovis</b>, king of the <b>Franks</b> (Gaul), converted to Christianity in 496 after praying during a battle, urged by his wife Clothilde. Around 3,000 warriors were baptized. By 511 he had united the Franks. This began the Frankish–Church partnership.</li>
+      <li><b>Battle of Tours (732)</b>: <b>Charles Martel</b> stopped Muslim armies from going further into Western Europe (they still ruled most of Spain).</li>
+      <li><b>Charlemagne</b> (ruled 768–814), Charles Martel's grandson, conquered France, much of Germany, Italy, and northern Spain. On <b>Christmas 800</b>, <b>Pope Leo III</b> crowned him Emperor of the Romans.</li>
+      <li><b>His government</b>: spread Christianity, gave land to nobles for soldiers, and sent <b><i>missi dominici</i></b> ("lord's messengers") to check on local rulers. <b>Revival of learning</b>: his court at Aachen was a "second Rome," with a palace school, monastery schools, and <b>Alcuin of York</b>'s curriculum. Charlemagne could read but not write. He blended Roman, Christian, and Germanic traditions.</li>
+    </ul>
+    <div class="must"><b>Know cold: 3 effects of the crowning of 800</b>1) It united the Christian West under a "Roman" emperor. 2) The pope became a political power, since he could name an emperor. 3) It angered the Byzantine emperor in Constantinople and widened the East–West split.</div>
+    <details class="work"><summary>Gallery Walk · List Charlemagne's accomplishments, and what does "proliferated" mean?</summary><div><p>Charlemagne conquered and united much of Western Europe (France, Germany, Italy), was crowned Emperor of the Romans in 800, rewarded loyal knights with land (a foundation of feudalism), and built schools and hired scholars at Aachen. "Proliferated" means <b>spread or multiplied rapidly</b>: his support for education helped spread learning that later fed the Renaissance.</p></div></details>
+  </div>
+
+  <!-- 2 -->
+  <div class="sec" id="s-feudal">
+    <h2><span class="num">UNIT 1 · SECTION 2</span>Feudalism, manors, and the Church</h2>
+    <ul>
+      <li><b>Why feudalism</b>: after Charlemagne died, his weak successors couldn't stop invasions by <b>Vikings</b> (from Scandinavia), <b>Magyars</b> (from the east), and <b>Muslims</b> (from the south). People needed local protection.</li>
+      <li><b>Feudalism</b>: a lord grants a <b>fief</b> (land, including its peasants and buildings) to a <b>vassal</b>. The vassal pledges loyalty, <b>40 days of military service a year</b>, money, and advice, and the lord protects him. A man could be a vassal to one lord and a lord to others, and his first loyalty went to his <b>liege lord</b>.</li>
+      <li><b>Social pyramid</b>: King → Nobles/Lords (dukes, counts) → Knights → Peasants/Serfs (80–90% of people).</li>
+      <li><b>Manor system</b> (the economic side): the lord gave housing, farmland, and protection, and serfs farmed, cared for animals, maintained the estate, and paid part of their grain. Serfs rarely traveled more than 25 miles.</li>
+      <li><b>The Church in daily life</b>: the <b>parish</b> priest gave sacraments (baptism, marriage, burial), and the Christian calendar set holy days. The <b>tithe</b> was 1/10 of income. Relics and pilgrimages were common. In 597 Pope Gregory I sent Augustine to convert England.</li>
+      <li><b>Monks and nuns</b>: the <b>Benedictine Rule</b> (Benedict, about 530, at Monte Cassino) required vows of <b>obedience, poverty, and chastity</b>. Their days combined prayer, work, and study. They cared for the poor and sick, ran schools, sheltered travelers, and <b>copied ancient manuscripts</b>, which preserved learning. Missionaries included St. Patrick in Ireland. <b>Friars</b> traveled and preached. <b>Universities</b> (law, medicine, astronomy) debated faith and reason.</li>
+      <li><b>Church power</b>: <b>papal supremacy</b> (the pope claimed authority over kings); <b>canon law</b> and Church courts; <b>excommunication</b> (cut off from the sacraments and Christian burial, and shunned; King Robert the Pious was excommunicated for marrying his cousin); and the <b>interdict</b> (a whole region denied the sacraments).</li>
+      <li><b>Lay investiture conflict</b>: Holy Roman Emperor <b>Henry IV</b> and <b>Pope Gregory VII</b> fought over who appoints bishops, causing about 50 years of war in Germany. The <b>Concordat of Worms (1122)</b> settled it: the Church gives spiritual authority, and the emperor grants fiefs.</li>
+    </ul>
+    <details class="work"><summary>Gallery Walk · Three reasons the pope gained so much power, and why popes and kings argued</summary><div><p>1) After Rome fell, the Church was the one institution that survived and gave order, so people looked to the pope for leadership. 2) He was seen as God's representative on earth and controlled the sacraments needed for salvation. 3) The Church was enormously wealthy (land, tithes) and issued bulls everyone had to follow. Popes and kings argued because both claimed supreme authority. Disputes over appointing bishops (lay investiture) and moral issues, like Robert the Pious's marriage, led popes to excommunicate kings.</p></div></details>
+    <details class="work"><summary>Gallery Walk · Compare monks and friars, and explain how universities shifted thinking</summary><div><p>Monks lived apart from the world in monasteries under strict rules; friars (like Franciscans and Dominicans) took similar vows but traveled and preached among ordinary people. Universities taught law, medicine, and astronomy and encouraged human reason. Scholars began asking whether faith and reason could both be true and whether society was fair. That questioning helped lead to the Renaissance.</p></div></details>
+  </div>
+
+  <!-- 3 -->
+  <div class="sec" id="s-crusades">
+    <h2><span class="num">UNIT 1 · SECTION 3</span>The Crusades and the Reconquista</h2>
+    <ul>
+      <li><b>Cause</b>: the Seljuk Turks threatened the Byzantine Empire, and in 1093 the Byzantine emperor asked for help. In <b>1095 Pope Urban II</b> called a <b>crusade</b> (holy war) to retake Jerusalem, holy to Jews, Christians, and Muslims. He promised forgiveness of sins, and the rallying cry was "Deus vult" ("God wills it"). "Crusade" means "marked with a cross."</li>
+      <li><b>Other motives</b>: to send feuding knights abroad, give younger sons (who inherited nothing) land and wealth, offer adventure, and let Italian merchants (Venice, Genoa, Pisa) profit and seize trade routes.</li>
+      <li><b>Events</b>: the People's Crusade (1096) was wiped out. The First Crusade took <b>Jerusalem in 1099</b> and massacred Muslims and Jews, then set up four crusader states. The Second Crusade (1147) failed. <b>Saladin</b> retook Jerusalem in <b>1187</b>. The Third Crusade (<b>Richard I</b>, the Lionheart) failed, but a treaty let Christian pilgrims visit. The Fourth Crusade <b>sacked Constantinople in 1204</b> to help Venice. Acre fell in <b>1291</b>.</li>
+      <li><b>Effects</b>: 1) lasting Christian–Muslim hatred, plus massacres of Jewish communities in Europe; 2) trade and demand for spices, sugar, and silk grew, and a <b>money economy</b> let peasants pay rent in coins, weakening serfdom; 3) <b>kings</b> gained taxing power and popes gained prestige for a time; 4) a <b>wider worldview</b> (Marco Polo went to China in 1271), leading toward exploration; 5) Europeans learned from the Muslim world: better ships, maps, the compass, weapons. The East–West church split worsened.</li>
+      <li><b>Reconquista</b>: the long Christian campaign to drive the Muslims (<b>Moors</b>) out of Spain. <b>Granada fell in 1492</b> to Ferdinand and Isabella. The <b>Inquisition</b> (a Church court against heresy) targeted converted Jews and Muslims, using torture and burning at the stake. In <b>1492</b> Spain <b>expelled all practicing Jews and Muslims</b>.</li>
+    </ul>
+    <details class="work"><summary>Gallery Walk · Compare Crusade 1 and Crusade 3, and explain how the Crusades united Europe</summary><div><p>Both were launched to control Jerusalem, and both involved kings and knights from across Europe. The First Crusade succeeded, capturing Jerusalem in 1099. The Third failed militarily against Saladin and ended with a treaty allowing Christian pilgrims. The Crusades united Europe's kingdoms under one cause, Christendom, led by the pope, so knights from many lands fought side by side instead of against each other.</p></div></details>
+  </div>
+
+  <!-- 4 -->
+  <div class="sec" id="s-late">
+    <h2><span class="num">UNIT 1 · SECTION 4</span>Magna Carta, the Black Death, and the Hundred Years' War</h2>
+    <ul>
+      <li><b>Kings grow stronger</b>: more royal land, royal treasuries, taxes paid to the king, and councils of nobles and clergy that became <b>Parliament</b> (with the right to approve taxes). <b>Henry II</b> created <b>common law</b>, a legal system based on custom and court rulings that applied to all of England, enforced by traveling judges. France made the throne hereditary.</li>
+      <li><b>Magna Carta (June 15, 1215)</b>: cruel, high-taxing <b>King John</b> was forced by his nobles at Runnymede to sign the "Great Charter" (63 demands). For the first time, the king's power was limited. It required no new taxes without consulting nobles and clergy, no imprisonment without a fair trial (later <b>habeas corpus</b>), and that the king obey the law. It is the root of rights in England and the US. <span class="muted">(Your slide timeline says "1300." The real date is 1215.)</span></li>
+      <li><b>Black Death</b>: bubonic plague started in Asia (about 35 million died in China) and spread along trade routes (the Silk Road). In <b>1347</b> Genoese ships brought it to Sicily. It was carried by <b>fleas on rats</b> and caused dark blotches and swellings. It killed about <b>a third of Europe (about 25 million)</b>. Doctors blamed bad air or God's anger.</li>
+      <li><b>Effects of the plague</b>: towns shrank, trade fell, and prices rose; <b>labor shortages</b> let serfs demand wages or leave for cities, so the <b>manor system crumbled</b>; peasant revolts broke out; <b>Jews were blamed</b> and massacred; the Church lost prestige because prayers failed and priests died or fled.</li>
+      <li><b>Hundred Years' War (1337–1453)</b>: <b>Edward III</b> of England claimed the French crown. The English <b>longbow</b> won early battles. <b>Joan of Arc</b>, a teenage peasant who heard saints' voices, led the French in <b>1429</b> for Charles VII. She was captured, tried for witchcraft, and burned, and later declared a saint. With cannons, France pushed England out, leaving it only Calais.</li>
+      <li><b>Effects of the war</b>: the longbow and cannon ended the age of knights and castles; the French monarchy and national feeling grew; the English <b>Parliament</b> gained the "power of the purse." It marks the <b>end of the Middle Ages</b>.</li>
+    </ul>
+    <details class="work"><summary>Gallery Walk · How did the Magna Carta limit the king, and how is Parliament like the US government?</summary><div><p>The Magna Carta made the king consult nobles and clergy before raising taxes, protected nobles' property, guaranteed a fair trial before imprisonment, and declared that even the king must follow the law. Parliament, which grew from these councils, is like the US Congress: elected representatives make laws and control taxes, checking the leader's power.</p></div></details>
+    <details class="work"><summary>Gallery Walk · How did the plague reach Europe, and how did it break down feudalism?</summary><div><p>Traders on the Silk Road and ships from Asia carried infected rats and fleas to Italian ports in 1347, and the disease spread from there. So many people died that workers became scarce. Serfs could demand wages and better conditions or leave for cities, which "took power and control away from lords and put it back in the hands of kings and the common people."</p></div></details>
+    <details class="work"><summary>Compare and Contrast assignment · the two images</summary><div><p>Image 1 (a European manuscript) shows people burying piles of coffins: the <b>Black Death</b> in Europe around 1349. Image 2 (an Islamic manuscript) shows scholars in a library lined with books: the <b>Islamic Golden Age</b>. <b>Contrast</b>: Europe faced death, fear, and declining learning, while the Islamic world was a center of scholarship (Baghdad's House of Wisdom). <b>Similarity</b>: both are medieval manuscript paintings showing community life, and both societies were shaped by religion. Write in complete, proofread sentences.</p></div></details>
+  </div>
+
+  <!-- 5 -->
+  <div class="sec" id="s-rise">
+    <h2><span class="num">UNIT 2 · SECTION 5</span>The rise of Islam</h2>
+    <ul>
+      <li><b>Geography</b>: the Arabian Peninsula (Southwest Asia) is a <b>bridge between Africa, Asia, and Europe</b>, with water access to the Mediterranean, Red Sea, Persian Gulf, and Indian Ocean. It is mostly desert, home to nomadic <b>Bedouins</b> organized in clans. By the 600s, oasis and market towns sat on trade routes (spices, incense, silk, carried by camel <b>caravans</b>).</li>
+      <li><b>Mecca</b> was a trade and pilgrimage center. The <b>Ka'aba</b> held about 360 idols, and a no-violence zone helped trade. Arab Christians and Jews were already <b>monotheists</b> (Allah = God in Arabic; Elohim in Hebrew).</li>
+      <li><b>Muhammad</b>: born in Mecca around <b>570</b> into the <b>Banu Quraysh</b>. He was orphaned, raised by his uncle, and had no formal education. He worked as a trader for the widow <b>Khadijah</b> and married her at 25. Troubled by idol worship, he meditated in a cave. Around <b>610</b>, Muslims believe, the <b>angel Gabriel</b> revealed that there is one God, Allah. He is seen as the last prophet after Abraham, Moses, and Jesus.</li>
+      <li><b>Descent</b>: Muslims believe Muhammad descends from <b>Abraham through Ishmael</b>. The <b>Dome of the Rock</b> (691, on the Temple Mount) marks where Muslims believe Abraham prepared to sacrifice Ishmael and where Muhammad's Night Journey began.</li>
+      <li><b>Rejection and Hijra</b>: preaching from 613, he was rejected by the Quraysh, who feared it would hurt Mecca's trade and pilgrimage business. In <b>622</b> he made the <b>Hijra</b> ("flight") to Yathrib, renamed <b>Medina</b>. This is year 1 of the Islamic calendar. In Medina he became a religious, political, and military leader.</li>
+      <li><b>Medina's Jewish tribes</b>: relations broke down into conflict. Tribes were expelled, and the men of the <b>Banu Qurayza</b> were executed and the women and children enslaved. Khaybar was also attacked.</li>
+      <li><b>Return to Mecca</b>: after the <b>Treaty of Hudaybiyya</b> broke down, Muhammad marched on Mecca in <b>630</b> with 10,000 followers. The idols in the Ka'aba were destroyed, and the Quraysh converted and joined the <b>ummah</b> (community). He died in <b>632</b>. His revelations were collected in Arabic as the <b>Qur'an</b>.</li>
+      <li><b>Beliefs and practices</b>: no priests; people worship God directly; <b>ulama</b> (scholars) interpret; <b>Sharia</b> is Islamic law; no pork or alcohol (halal); <b>jihad</b> means "struggle" (used both for inner effort and to justify wars of conquest).</li>
+    </ul>
+    <div class="tw"><table><thead><tr><th>Pillar</th><th>Arabic</th><th>Meaning</th></tr></thead><tbody>
+      <tr><td>1</td><td><b>Shahada</b></td><td>Declaration of faith: one God, and Muhammad is his prophet</td></tr>
+      <tr><td>2</td><td><b>Salat</b></td><td>Prayer five times a day, facing Mecca (the qibla)</td></tr>
+      <tr><td>3</td><td><b>Zakat</b></td><td>Charity (alms) to the poor</td></tr>
+      <tr><td>4</td><td><b>Sawm</b></td><td>Fasting during Ramadan</td></tr>
+      <tr><td>5</td><td><b>Hajj</b></td><td>Pilgrimage to Mecca once in a lifetime, if able</td></tr>
+    </tbody></table></div>
+    <details class="work"><summary>Review · Who was Muhammad, where did he come from, and how did his tribe react?</summary><div><p>Muhammad (around 570–632) is the prophet of Islam. Muslims believe he received God's revelations through the angel Gabriel, which became the Qur'an. He came from Mecca and the Banu Quraysh tribe, who rejected and persecuted him because his one-God message threatened Mecca's idol-based pilgrimage trade. He fled to Medina in 622 (the Hijra).</p></div></details>
+    <details class="work"><summary>Review · What happened at the Ka'aba after the Treaty of Hudaybiyya was broken?</summary><div><p>Muhammad led 10,000 followers to conquer Mecca in 630. The idols inside the Ka'aba were destroyed, it was rededicated to the one God, and the Quraysh converted and joined the ummah. Polytheism was crushed in Arabia.</p></div></details>
+  </div>
+
+  <!-- 6 -->
+  <div class="sec" id="s-spread">
+    <h2><span class="num">UNIT 2 · SECTION 6</span>Caliphs, the Sunni–Shia split, and the spread of Islam</h2>
+    <ul>
+      <li><b>Succession</b>: Muhammad had no son or named heir. One group backed <b>Ali</b> (his cousin and son-in-law, the closest male relative). Another backed <b>Abu Bakr</b> (friend, father-in-law, experienced leader). Abu Bakr became the first <b>caliph</b> ("deputy").</li>
+      <li><b>Sunni</b> = followers of Abu Bakr's line (the large majority today). <b>Shia</b> (Shiite) = "party of Ali." They believe leadership belonged to Ali and his descendants, so they <b>do not accept the first three caliphs</b> as rightful.</li>
+    </ul>
+    <div class="tw"><table><thead><tr><th>Caliph</th><th>Years</th><th>Key facts</th></tr></thead><tbody>
+      <tr><td><b>Abu Bakr</b></td><td>632–634</td><td>Fought Bedouin tribes that tried to break away, keeping unity by force</td></tr>
+      <tr><td><b>Umar</b></td><td>634–644</td><td>Conquered Egypt, Syria, Iraq (and Jerusalem); assassinated</td></tr>
+      <tr><td><b>Uthman</b></td><td>644–656</td><td>From the Umayyad family; spread Islam across North Africa; assassinated</td></tr>
+      <tr><td><b>Ali</b></td><td>656–661</td><td>Conflict with Mu'awiyah (Umayyad governor of Syria); killed in 661, and the Umayyads took power</td></tr>
+    </tbody></table></div>
+    <ul>
+      <li>These four are the <b>Rashidun</b> ("Rightly Guided Caliphs").</li>
+      <li><b>Battle of Karbala (680)</b>: Ali's son <b>Husayn</b> and his small band were killed by Umayyad forces. Shia mourn this every year, and it made the split permanent.</li>
+      <li><b>Why Islam spread so fast</b>: Bedouin military skill and the idea of jihad; the Byzantine and Persian empires were exhausted; persecuted groups sometimes welcomed the conquerors; the message of equality among believers; conquered peoples could keep their religion but paid a poll tax (<b>jizya</b>), and converting removed the tax, an incentive. Islam reached Spain and was stopped at <b>Tours (732)</b>.</li>
+      <li><b>Dhimmi</b> = protected non-Muslims, mainly "<b>People of the Book</b>" (Jews and Christians). They could worship but paid the jizya, faced restrictions, and were not equal to Muslims. Enforcement varied by ruler. Polytheists had to convert.</li>
+      <li><b>Results</b>: old trade networks between Africa and Eurasia revived; <b>Arabic</b> became a shared language; Mecca became an "international" meeting place through the hajj, spreading ideas (cultural diffusion).</li>
+    </ul>
+    <details class="work"><summary>Review · Why did Islam split into Sunni and Shia, and do Shia recognize the four caliphs?</summary><div><p>The split began over who should lead after Muhammad died in 632. Sunni accepted Abu Bakr, chosen by the community, and the caliphs after him. Shia believed leadership belonged to Ali and his descendants. Shia do <b>not</b> accept Abu Bakr, Umar, and Uthman as rightful; they see Ali as the first legitimate leader (imam). The killing of Ali (661) and his son Husayn at <b>Karbala (680)</b> made the division permanent.</p></div></details>
+    <details class="work"><summary>Review · What was the status of Jews and Christians under Islamic rule?</summary><div><p>They were <b>dhimmis</b>, protected "People of the Book." They could practice their religion and run their own communities, but they paid the <b>jizya</b> tax and faced restrictions, such as limits on new houses of worship, and were legally second-class. Treatment depended on the ruler: some eras were tolerant, others brought persecution.</p></div></details>
+  </div>
+
+  <!-- 7 -->
+  <div class="sec" id="s-golden">
+    <h2><span class="num">UNIT 2 · SECTION 7</span>The Golden Age, Jewish life, and the Mongols</h2>
+    <ul>
+      <li><b>Baghdad</b>: founded in <b>762</b> by the Abbasid caliph al-Mansur, between the <b>Tigris and Euphrates</b>. It was a round city with <b>3 walls</b> and <b>4 gates</b>, the caliph's palace and mosque at the center, and canals for water. Markets later moved outside the walls.</li>
+      <li><b>House of Wisdom</b>: a great library and translation center where scholars translated Greek, Persian, and Indian works into Arabic and advanced <b>algebra</b>, astronomy, medicine, geography, and philosophy. Muslim scholars saw science as a way to understand God's creation, while much of Christian Europe was suspicious of ancient pagan learning.</li>
+      <li><b>Other centers</b>: <b>Cordoba</b> (Spain) rivaled Baghdad with paved, lit streets and huge libraries while most European cities were small and dirty. Also <b>Cairo</b>. The <b>Alhambra</b> (Granada) shows Islamic architecture: courtyards, fountains, geometric patterns, and calligraphy, with no images of people.</li>
+      <li><b>Paper</b> was learned from Chinese prisoners (about 751, Samarkand). It made books cheaper and spread knowledge. <b>Arabic numerals</b> (from India) and zero spread to Europe.</li>
+      <li><b>Why Islam encouraged travel</b> (packet): the Qur'an encourages it; prayer toward Mecca requires geography; Arabic is a common language; the <b>hajj</b>; calendars and prayer times required astronomy.</li>
+      <li><b>Travel inventions</b>: <b>astrolabe</b> (position at sea), <b>magnetic compass</b> (from China), observatories, <b>pilot charts</b> (Ibn Majid, Sulaiman Tajir), math (algebra, trigonometry).</li>
+      <li><b>Muslim travelers</b>: <b>Ibn Battuta</b> and Ibn Jubayr (wrote about their journeys), <b>Ibn Fadlan</b> (described the Vikings in Russia), <b>al-Idrisi</b> (mapmaker in Sicily), <b>Zheng He</b> (Muslim Chinese admiral, 7 voyages), al-Masudi and al-Maqdisi.</li>
+      <li><b>Muslim cities</b> had mosques, bazaars (markets), libraries, fine homes, and humble dwellings. <b>Caravanserai</b> = an inn for caravans.</li>
+    </ul>
+    <h3>Jewish life under Islamic rule (two articles)</h3>
+    <div class="grid2">
+      <div class="card stack" style="gap:8px"><h3>Aish: "When Jews Lived Under Muslim Rule"</h3><p>Argues the "peaceful past" is a <b>myth</b>. Evidence: Muhammad's expulsions and the Banu Qurayza executions; dhimmi second-class status and humiliating laws (stricter under the Mamluks); massacres such as <b>Granada 1066</b> (vizier Yosef ibn Nagrela killed), forced conversions under the <b>Almohads</b> (1100s), Fez, and Yemen's Mawza exile (1679). It also says Europe was similar overall: good and bad periods in both.</p></div>
+      <div class="card stack" style="gap:8px"><h3>Jewish Refugees: "There were good times for Jews under Islamic rule"</h3><p>As its title says, it emphasizes the <b>good periods</b>, like the Golden Age of Spain and Baghdad, when Jews served as viziers, doctors, merchants, and scholars (for example, Maimonides was physician to Saladin's court) and often fared better than in Christian Europe. <span class="muted">(This page couldn't be read here, so check your class notes.)</span></p></div>
+    </div>
+    <details class="work"><summary>Assignment · Can both narratives be true? How should we read contradictory evidence?</summary><div><p>Yes. Islamic rule lasted over 1,000 years across three continents, so Jewish life varied by <b>place, ruler, and era</b>. Some periods (Cordoba, Abbasid Baghdad) brought opportunity, while others (the Almohads, Granada 1066) brought persecution. Even in good times, dhimmi status meant legal inequality. Historians handle contradictions by checking each author's purpose and evidence, looking at dates and regions, and avoiding one-sided generalizations.</p></div></details>
+    <h3>The Mongols destroy Baghdad (1258)</h3>
+    <p>By the mid-1200s Baghdad was past its peak. About 150,000 Mongols besieged it for two weeks and entered on <b>February 10, 1258</b>. A week of slaughter followed: mosques, hospitals, libraries, and palaces were destroyed, and so many books were thrown into the Tigris that it "ran black with ink." The historian <b>Ibn Kathir</b> described the massacre. Few escaped (some dhimmis, merchants who paid for protection). This ended the Abbasid caliphate and the Golden Age's center of learning.</p>
+    <details class="work"><summary>Exit ticket · What role did the Mongol invasion play in the decline of the Arab Islamic world?</summary><div><p>The Mongol sack of Baghdad in 1258 was a major blow. It killed the caliph and much of the population, ending the Abbasid caliphate that had united the Muslim world. It also destroyed the House of Wisdom and libraries, so centuries of knowledge were lost in the Tigris. The empire was already weakening, but the Mongols turned decline into collapse, and the center of Islamic power and learning shifted elsewhere (Cairo, later the Ottomans).</p></div></details>
+    <details class="work"><summary>Empire of Faith · Hajj, Baghdad, House of Wisdom, Cordoba, and Europe vs. the Muslim world</summary><div><p><b>Hajj</b>: pilgrims from Africa to Asia met in Mecca and carried goods, ideas, and inventions home (cultural diffusion). <b>Baghdad</b>: a planned round city, rich, huge, and full of markets and scholars. <b>House of Wisdom</b>: translated and expanded Greek, Persian, and Indian knowledge, with breakthroughs in algebra, astronomy, optics, and medicine. Scientists were sent across the empire to gather and share knowledge. <b>Cordoba</b>: lit, paved streets and libraries with hundreds of thousands of books, while European cities were small and mostly illiterate. <b>Comparison</b>: during Europe's Early Middle Ages, the Muslim world was far ahead in learning, trade, and city life.</p></div></details>
+  </div>
+
+  <!-- 8 -->
+  <div class="sec" id="s-ren">
+    <h2><span class="num">UNIT 3 · SECTION 8</span>The Italian Renaissance</h2>
+    <ul>
+      <li><b>Renaissance</b> = "rebirth" of classical Greek and Roman learning and art. It began in <b>Italy around 1350</b>, spread north, and lasted into the 1600s. It shifted from the medieval focus on salvation toward life on earth, sometimes called the start of the "modern world."</li>
+      <li><b>Why Italy</b>: independent, competing <b>city-states</b> (Florence, Venice, Genoa, Milan) grew rich from trade, including <b>trade links left by the Crusades</b> (with the Mamluks, Ottomans, and Safavids). Roman ruins were all around. After the Ottomans took <b>Constantinople in 1453</b>, <b>Byzantine scholars fled to Italy</b> with Greek texts. This was cultural diffusion through the Silk Road and Mediterranean trade.</li>
+      <li><b>Florence</b>: the banking center of Europe. The <b>Medici</b> bank (1397–1494) pioneered better bookkeeping and letters of credit. <b>Cosimo de' Medici</b> founded the dynasty; <b>Lorenzo the Magnificent</b> sponsored Botticelli and Michelangelo. The family produced four popes (including <b>Leo X</b>).</li>
+      <li><b>Patrons</b> = wealthy people who paid for art, to show status or as penance for <b>usury</b> (lending money at interest).</li>
+      <li><b>Humanism</b> = focus on human potential, reason, and classical learning. <b>Secularism</b> = focus on worldly matters. <b>Individualism</b> = celebrating personal achievement. All encouraged questioning authority.</li>
+      <li><b>Art changes</b>: realistic human bodies, emotion, classical subjects, <b>linear perspective</b> (lines meeting at a vanishing point to create depth), shading. Architecture borrowed Greek and Roman domes, columns, and symmetry (<b>Brunelleschi's dome</b> on Florence Cathedral, the Duomo).</li>
+      <li><b>Northern Renaissance</b>: more religious "Christian humanism," everyday scenes, oil painting; Erasmus, Thomas More, Shakespeare. The <b>printing press</b> (Gutenberg, about 1450) spread ideas fast.</li>
+    </ul>
+    <details class="work"><summary>Packet · How did cultural diffusion lead to the Renaissance, and how was Italy different from the rest of Europe?</summary><div><p>Trade with the Muslim world and Asia (via the Crusades, the Silk Road, and Mediterranean ports) brought wealth, goods, and ideas to Italy, and Byzantine scholars brought Greek texts after 1453. Unlike feudal kingdoms elsewhere, Italy was a peninsula of independent, urban city-states with rich merchants and bankers. Their competition and wealth paid for art, scholarship, and new ideas.</p></div></details>
+  </div>
+
+  <!-- 9 -->
+  <div class="sec" id="s-figures">
+    <h2><span class="num">UNIT 3 · SECTION 9</span>Renaissance people and works</h2>
+    <div class="tw"><table><thead><tr><th>Person</th><th>Known for</th><th>Key works and ideas</th></tr></thead><tbody>
+      <tr><td><b>Leonardo da Vinci</b> (1452–1519)</td><td>The ultimate "Renaissance man": painter, scientist, inventor, engineer</td><td>Mona Lisa (about 1503–06, sfumato blending), The Last Supper, 13,000 pages of notebooks (anatomy, machines)</td></tr>
+      <tr><td><b>Michelangelo</b> (1475–1564)</td><td>Sculptor, painter, architect</td><td>Sistine Chapel ceiling (1508–12, Creation of Adam), David (1504, symbol of Florence's liberty), Pietà (his only signed work), dome of St. Peter's</td></tr>
+      <tr><td><b>Raphael</b> (1483–1520)</td><td>Harmony and perspective</td><td>School of Athens (1509–11, Plato and Aristotle at the center), Wedding of the Virgin, Sistine Madonna</td></tr>
+      <tr><td><b>Botticelli</b> (1445–1510)</td><td>Medici-sponsored painter of myths</td><td>The Birth of Venus, Primavera</td></tr>
+      <tr><td><b>Dante</b> (1265–1321)</td><td>Poet</td><td><i>The Divine Comedy</i> (Inferno, Purgatory, Paradise), written in <b>vernacular</b> Italian, not Latin</td></tr>
+      <tr><td><b>Petrarch</b> (1304–1374)</td><td>"Father of Humanism"</td><td>Collected classical manuscripts; love poems to Laura</td></tr>
+      <tr><td><b>Machiavelli</b> (1469–1527)</td><td>Political thinker</td><td><i>The Prince</i> (1513): a ruler should do what keeps power ("the ends justify the means"), and it is "safer to be feared than loved" if you can't be both</td></tr>
+      <tr><td><b>Erasmus</b> (1466–1536)</td><td>Dutch Christian humanist</td><td><i>In Praise of Folly</i> mocked Church corruption, helping inspire the Reformation</td></tr>
+      <tr><td><b>Thomas More</b></td><td>English humanist</td><td><i>Utopia</i> (1516), an imaginary ideal society</td></tr>
+      <tr><td><b>Shakespeare</b> (born 1564)</td><td>England's greatest writer</td><td>Plays and sonnets about human nature</td></tr>
+    </tbody></table></div>
+    <details class="work"><summary>Packet · Why is Leonardo a "Renaissance man," and what did Machiavelli believe a ruler should be?</summary><div><p>Leonardo mastered many fields (painting, science, engineering, anatomy) and connected them, which is the Renaissance ideal of a well-rounded person. Machiavelli argued a ruler should be practical, not idealistic: do whatever keeps the state secure, even cruel things, and prefer being feared to being loved, since people are less likely to betray someone they fear.</p></div></details>
+    <details class="work"><summary>Exit ticket · As a wealthy patron in Florence, what would you commission?</summary><div><p>Strong answers name real types of work: an altarpiece or chapel frescoes (religious devotion and penance for usury), a portrait of my family (status), classical myth paintings like Botticelli's (humanist taste), or a public building or statue like the David (civic pride). Explain that patrons used art to show wealth, piety, and power.</p></div></details>
+  </div>
+
+  <!-- 10 -->
+  <div class="sec" id="s-ref">
+    <h2><span class="num">UNIT 3 · SECTION 10</span>The Protestant Reformation and the Counter-Reformation</h2>
+    <ul>
+      <li><b>Causes</b>: lingering effects of the Black Death and the Hundred Years' War; poorly educated clergy busy with worldly affairs; Church wealth and corruption; Italians dominating the Church (angering Germans and English); merchants wanting to lend at interest (usury); science (Copernicus) challenging Church teaching; humanism encouraging questions; and the <b>printing press</b>. Above all, <b>indulgences</b>: paying for forgiveness of sins (Tetzel: "As soon as the coin in the coffer rings, the soul from purgatory springs").</li>
+      <li><b>Church hierarchy</b>: Pope → Cardinals (elect the pope) → Archbishops → Bishops → Priests and monks → Laity (ordinary members).</li>
+      <li><b>Early reformers</b>: <b>John Wycliffe</b> (England) translated the Bible into English; his body was dug up and burned in 1428. <b>Jan Hus</b> (Bohemia) wanted services in the vernacular and was burned at the stake in 1415. Both said the <b>Bible outranks Church leaders</b>.</li>
+      <li><b>Protestant</b> = one who protested against the Catholic Church. <b>Reformation</b> = the movement demanding change.</li>
+      <li><b>Martin Luther</b> (German monk): posted the <b>95 Theses</b> in <b>Wittenberg in 1517</b> attacking indulgences, the pope's power, and Church wealth. The printing press spread them. His beliefs: <b>salvation by faith alone</b>, the <b>Bible as the only authority</b>, all people <b>equal before God</b>. In <b>1520</b> he burned Pope <b>Leo X</b>'s bull and was <b>excommunicated</b>. At the <b>Diet of Worms (1521)</b> he refused to recant, and Emperor <b>Charles V</b>'s <b>Edict of Worms</b> declared him an outlaw. He translated the New Testament into German, and his followers became <b>Lutherans</b>.</li>
+      <li><b>Peasants' War (1524–25)</b>: peasants demanded an end to serfdom (the Twelve Articles). Luther opposed the revolt, and the princes killed about 100,000. Northern German princes backed Luther, which led to war with Charles V, ended by the <b>Peace of Augsburg (1555)</b>: each prince picks his state's religion, Catholic or Lutheran.</li>
+      <li><b>Henry VIII</b> (England): wanted to annul his marriage to <b>Catherine of Aragon</b> (no son). The pope refused, so Parliament passed the <b>Act of Supremacy (1534)</b> making Henry head of the <b>Church of England</b> (Anglican). He closed the monasteries. This was <b>political and personal, not theological</b>. Six wives: "divorced, beheaded, died, divorced, beheaded, survived." <b>Elizabeth I</b>'s 1559 settlement blended Catholic ritual with Protestant teaching.</li>
+      <li><b>John Calvin</b>: <b>predestination</b> (God decides before birth who is saved), a strict moral life and work ethic, <b>Geneva</b> run as a <b>theocracy</b>. Spread to France (<b>Huguenots</b>), England (<b>Puritans</b>), and Scotland: <b>John Knox</b> founded the <b>Presbyterians</b>.</li>
+      <li><b>Anabaptists</b> ("baptize again"): baptism only for adults who choose it, separation of church and state. They were persecuted by both sides.</li>
+      <li><b>Counter-Reformation</b>: the Catholic response. The <b>Council of Trent (1545–63)</b> aimed to <b>refute Protestant beliefs and clarify Catholic doctrine</b>. It said good works matter along with faith; authority comes from Scripture <i>and</i> Church tradition; it reaffirmed transubstantiation and purgatory; it reformed indulgence abuses but defended the Church's right to grant them; and it led to the Gregorian calendar. Also: the <b>Jesuits</b> (Ignatius of Loyola) spread Catholic education and missions.</li>
+    </ul>
+    <div class="tw"><table><thead><tr><th></th><th>Catholic (Trent)</th><th>Luther</th><th>Calvin</th><th>Anglican (Henry VIII)</th></tr></thead><tbody>
+      <tr><td><b>Salvation</b></td><td>Faith + good works + sacraments</td><td>Faith alone</td><td>Predestination</td><td>Mostly Catholic ritual, later Protestant</td></tr>
+      <tr><td><b>Authority</b></td><td>Pope, Scripture, and tradition</td><td>Bible alone</td><td>Bible; Geneva theocracy</td><td>The king or queen heads the church</td></tr>
+      <tr><td><b>Why break?</b></td><td>(Did not break)</td><td>Indulgences, corruption</td><td>Theology</td><td>Annulment, power</td></tr>
+    </tbody></table></div>
+    <details class="work"><summary>Exit ticket · What was the main objective of the Counter-Reformation?</summary><div><p>The main goal of the Counter-Reformation was to stop the spread of Protestantism and strengthen the Catholic Church from within. At the Council of Trent (1545–63), bishops refuted Protestant ideas: they insisted salvation comes through faith <i>and</i> good works, not faith alone, and that authority comes from Scripture and Church tradition, not the Bible alone. They reaffirmed beliefs Protestants attacked, like transubstantiation and purgatory. At the same time they responded to Luther's complaints by reforming abuses such as the selling of indulgences. In this way the Church both answered the Protestant challenge and fixed the corruption that had sparked it.</p></div></details>
+  </div>
+
+  <!-- 11 -->
+  <div class="sec" id="s-explore">
+    <h2><span class="num">UNIT 4 · SECTION 11</span>Exploration and conquest</h2>
+    <p>Full detail is on your Unit 4 site. The essentials:</p>
+    <ul>
+      <li><b>Motives</b>: God, Gold, Glory, plus spices. The Ottomans took Constantinople in 1453 and Italian middlemen controlled the old routes. Renaissance curiosity also played a part.</li>
+      <li><b>Technology</b>: the <b>caravel</b> (lateen and square sails), <b>astrolabe</b> (latitude), compass, portolan charts. <b>Risks</b>: scurvy, storms, starvation, mutiny.</li>
+      <li><b>Portugal east</b>: Prince Henry → Dias (1488, Cape of Good Hope) → da Gama (1498, India) → Cabral (1500, Brazil). <b>Spain west</b>: Columbus (1492). Pope's line (1493) → <b>Treaty of Tordesillas (1494)</b>.</li>
+      <li><b>Columbus</b>: Genoese, sponsored by Ferdinand and Isabella. He thought the Earth was smaller. He landed on October 12, 1492, at Guanahaní and made four voyages. The <b>Taíno</b> were nearly wiped out.</li>
+      <li><b>Cabot</b> (England, 1497, Newfoundland) · <b>Vespucci</b> ("New World," "America" map in 1507) · <b>Magellan</b> (Spain, 1519, killed in the Philippines in 1521; Elcano and 18 men completed the first circumnavigation in 1522).</li>
+      <li><b>Cortés</b> vs. the Aztecs (Moctezuma II, Tenochtitlan falls in 1521): <b>Tlaxcalan allies, smallpox, steel/guns/horses</b>, La Malinche. <b>Pizarro</b> vs. the Inca: civil war and smallpox, Atahualpa captured at Cajamarca in 1532 and executed in 1533. <b>Ponce de León</b>: Puerto Rico, Florida in 1513.</li>
+    </ul>
+  </div>
+
+  <!-- 12 -->
+  <div class="sec" id="s-exchange">
+    <h2><span class="num">UNIT 4 · SECTION 12</span>The Columbian Exchange and colonization</h2>
+    <ul>
+      <li><b>Columbian Exchange</b> (named by Alfred Crosby, 1972): the transfer of plants, animals, people, and diseases between the hemispheres after 1492.</li>
+      <li><b>Americas → Old World</b>: corn, potato, tomato, cacao, tobacco, squash and pumpkin, pineapple, peanuts, <b>turkey</b>, llama. <b>Old World → Americas</b>: horses, cattle, pigs, chickens, wheat, rice, <b>sugarcane, coffee, bananas</b>, apples, <b>smallpox</b>, measles.</li>
+      <li><b>Effects</b>: 80–95% of Native peoples died (Crosby: germs were the crucial factor); potatoes and corn fed population booms; horses changed Plains life; Ireland's potato famine (1845–49) showed the danger of relying on one crop.</li>
+      <li><b>Colonization</b>: <b>mercantilism</b> (colonies enrich the home country), the <b>encomienda</b> (forced Native labor), <b>Bartolomé de las Casas</b> (protested the abuse), sugar plantations, and the <b>Atlantic slave trade</b> (about 12 million Africans, the triangular trade and Middle Passage).</li>
+    </ul>
+  </div>
+
+  <!-- 13 -->
+  <div class="sec" id="s-essay">
+    <h2><span class="num">SECTION 13</span>Big essay themes across the units</h2>
+    <p>Midterm essays usually connect units. Use <b>claim → two specific examples with dates → long-term effect → counterargument</b>.</p>
+    <details class="work"><summary>How did the Islamic world and Christian Europe differ in the Middle Ages?</summary><div><p><b>Claim</b>: during the Early and High Middle Ages, the Islamic world was more advanced in learning, cities, and trade. <b>Evidence</b>: Baghdad's House of Wisdom (founded under the Abbasids, after 762) translated and advanced Greek science and algebra while Europe's literacy collapsed after Rome fell in 476; Cordoba had lit streets and vast libraries while European towns were small. <b>Long-term</b>: Europeans gained this knowledge through the Crusades and Spain, which helped spark the Renaissance. <b>Counter</b>: Europe preserved learning in monasteries and revived it under Charlemagne, and by 1258 the Mongols had wrecked Baghdad.</p></div></details>
+    <details class="work"><summary>Was the Black Death a turning point that ended feudalism?</summary><div><p><b>Claim</b>: yes. By killing about a third of Europe (1347–51), it created labor shortages that let serfs demand wages or leave for cities, breaking the manor system. <b>Evidence</b>: peasant revolts followed, and lords had to pay workers; the Church lost prestige when prayers failed. Together with the Hundred Years' War (1337–1453), where longbows and cannons made knights obsolete, power shifted to kings and commoners. <b>Counter</b>: the Crusades had already started a money economy, so the plague sped up a change already underway.</p></div></details>
+    <details class="work"><summary>How did the Renaissance lead to the Reformation?</summary><div><p><b>Claim</b>: Renaissance ideas made people question Church authority. <b>Evidence</b>: humanism and the study of original texts led scholars like Erasmus (<i>In Praise of Folly</i>) to criticize corruption; the printing press (about 1450) spread Luther's 95 Theses (1517) across Germany in weeks, and Luther's German Bible let ordinary people read Scripture themselves. <b>Long-term</b>: Christianity split permanently (the Peace of Augsburg, 1555), and kings like Henry VIII (1534) took control of religion. <b>Counter</b>: earlier critics (Wycliffe, Hus) show the anger at Church corruption came before the Renaissance.</p></div></details>
+    <details class="work"><summary>Connect the Crusades to the Age of Exploration</summary><div><p><b>Claim</b>: the Crusades set the stage for exploration. <b>Evidence</b>: crusaders brought home a taste for spices and silks and learned better maps, the compass, and ship design from the Muslim world; Italian merchants grew rich from this trade, funding the Renaissance; when the Ottomans took Constantinople in 1453, Europeans looked for sea routes (da Gama, 1498; Columbus, 1492). <b>Long-term</b>: global empires and the Columbian Exchange. <b>Counter</b>: exploration also came from Renaissance curiosity and new ship technology like the caravel.</p></div></details>
+  </div>
+
+  <div class="sec" id="s-vocab">
+    <h2><span class="num">VOCABULARY</span>Terms to define</h2>
+    <div class="tw"><table><tbody>
+      <tr><td><b>Feudalism</b></td><td>System where lords grant land (fiefs) to vassals in exchange for loyalty and military service</td></tr>
+      <tr><td><b>Fief / vassal / serf</b></td><td>Land granted by a lord / one who receives land and owes service / peasant bound to the lord's land</td></tr>
+      <tr><td><b>Manor</b></td><td>A lord's estate; the economic system of feudalism</td></tr>
+      <tr><td><b>Tithe</b></td><td>Tax of one-tenth of income paid to the Church</td></tr>
+      <tr><td><b>Excommunication / interdict</b></td><td>Cutting a person off from the Church / denying a whole region the sacraments</td></tr>
+      <tr><td><b>Lay investiture</b></td><td>Kings appointing bishops; settled by the Concordat of Worms (1122)</td></tr>
+      <tr><td><b>Crusade</b></td><td>Holy war called by the pope to retake the Holy Land</td></tr>
+      <tr><td><b>Reconquista / Inquisition</b></td><td>Christian reconquest of Spain / Church court to punish heresy</td></tr>
+      <tr><td><b>Common law / Parliament</b></td><td>Law built from custom and court rulings / England's lawmaking body that approves taxes</td></tr>
+      <tr><td><b>Monotheism</b></td><td>Belief in one God</td></tr>
+      <tr><td><b>Hijra</b></td><td>Muhammad's flight from Mecca to Medina in 622</td></tr>
+      <tr><td><b>Qur'an / ummah / caliph</b></td><td>Islam's holy book / the Muslim community / successor to Muhammad</td></tr>
+      <tr><td><b>Sunni / Shia</b></td><td>Majority that accepted Abu Bakr / those who believe leadership belonged to Ali</td></tr>
+      <tr><td><b>Dhimmi / jizya</b></td><td>Protected non-Muslim ("People of the Book") / the tax dhimmis paid</td></tr>
+      <tr><td><b>Jihad</b></td><td>"Struggle"; inner effort or holy war</td></tr>
+      <tr><td><b>Caravan / caravanserai / bazaar</b></td><td>Group of traders traveling together / inn for caravans / market</td></tr>
+      <tr><td><b>Renaissance</b></td><td>"Rebirth" of classical learning and art, starting in Italy around 1350</td></tr>
+      <tr><td><b>Humanism / secularism</b></td><td>Focus on human potential and classical learning / focus on worldly matters</td></tr>
+      <tr><td><b>Patron</b></td><td>Wealthy sponsor of artists</td></tr>
+      <tr><td><b>Perspective</b></td><td>Technique that creates the illusion of depth</td></tr>
+      <tr><td><b>Vernacular</b></td><td>The everyday language of a region (not Latin)</td></tr>
+      <tr><td><b>Usury</b></td><td>Lending money at interest</td></tr>
+      <tr><td><b>Indulgence</b></td><td>Pardon from punishment for sins, sold by the Church</td></tr>
+      <tr><td><b>Predestination</b></td><td>Calvin's belief that God decides in advance who is saved</td></tr>
+      <tr><td><b>Theocracy</b></td><td>Government run by religious leaders</td></tr>
+      <tr><td><b>Annul</b></td><td>To declare a marriage invalid</td></tr>
+      <tr><td><b>Columbian Exchange / mercantilism / encomienda</b></td><td>See Unit 4: transfer between hemispheres / colonies enrich the home country / forced Native labor</td></tr>
+    </tbody></table></div>
+  </div>
+</section>
+
+<!-- ================= CARDS ================= -->
+<section class="panel" data-panel="cards" hidden>
+  <div class="stack">
+    <span class="eyebrow">Step 3 · Memorize it</span>
+    <h1>Flashcards</h1>
+    <p class="lede">Say the answer before you flip. Use the unit buttons to drill one unit at a time.</p>
+  </div>
+  <div class="fc-wrap">
+    <div class="row" id="fcUnits"></div>
+    <div class="row" style="justify-content:space-between"><span class="timer" id="fcCount"></span><button class="btn ghost" id="fcShuffle">Shuffle</button></div>
+    <button class="fc" id="fc" aria-live="polite"><div class="fc-in"><div class="fc-face front"><span class="eyebrow" id="fcTag"></span><div class="big" id="fcFront"></div><span class="muted" style="font-size:14px">Tap to flip</span></div><div class="fc-face back"><span class="eyebrow">Answer</span><div id="fcBack"></div></div></div></button>
+    <div class="row"><button class="btn ghost" id="fcAgain">Still learning</button><button class="btn" id="fcGot">Got it</button></div>
+  </div>
+</section>
+
+<!-- ================= POST ================= -->
+<section class="panel" data-panel="post" hidden>
+  <div class="stack">
+    <span class="eyebrow">Step 4 · After studying</span>
+    <h1>Post-test</h1>
+    <p class="lede">Same topics, all new questions. Submit to compare with your pre-test.</p>
+  </div>
+  <div class="stack" id="postQ"></div>
+  <div class="row"><button class="btn" id="postSubmit">Submit post-test</button><button class="btn ghost" id="postReset">Start over</button></div>
+  <div class="stack" id="postResult"></div>
+</section>
+
+<!-- ================= EXAM ================= -->
+<section class="panel" data-panel="exam" hidden>
+  <div class="stack">
+    <span class="eyebrow">Step 5 · Dress rehearsal</span>
+    <h1>Mock midterm</h1>
+    <p class="lede">Five parts covering all four units: multiple choice, vocabulary, sorting, short answers, and an essay. Write full sentences with names, dates, and places.</p>
+    <div class="row"><button class="btn ghost" id="timerBtn">Start timer</button><span class="timer" id="timerOut">Not timed</span></div>
+  </div>
+  <div class="stack" id="examQ"></div>
+  <div class="row"><button class="btn" id="examSubmit">Submit exam</button><button class="btn ghost" id="examReset">Start over</button></div>
+  <div class="stack" id="examResult"></div>
+</section>
+
+</main>
+
+<script>
+(function(){
+const $ = s => document.querySelector(s);
+const store = {
+  get(k, d){ try{ const v = localStorage.getItem('mid-'+k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
+  set(k, v){ try{ localStorage.setItem('mid-'+k, JSON.stringify(v)); }catch(e){} }
+};
+
+/* ---------- tabs ---------- */
+const tabs = [...document.querySelectorAll('.tab')];
+const TABS = ['quick','plan','pre','guide','cards','post','exam'];
+function show(name){
+  if(!document.querySelector('[data-panel="'+name+'"]')) name = 'quick';
+  tabs.forEach(t => t.setAttribute('aria-selected', t.dataset.tab === name ? 'true' : 'false'));
+  document.querySelectorAll('[data-panel]').forEach(p => p.hidden = p.dataset.panel !== name);
+  store.set('tab', name);
+}
+function jumpTo(el){ if(!el) return; window.scrollTo(0, Math.max(0, el.getBoundingClientRect().top + window.pageYOffset - 70)); }
+function bindJumps(root){
+  root.querySelectorAll('[data-jump]').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault(); show('guide'); jumpTo(document.getElementById(a.dataset.jump));
+  }));
+}
+tabs.forEach(t => t.addEventListener('click', () => { show(t.dataset.tab); window.scrollTo(0,0); }));
+bindJumps(document);
+const h = (location.hash||'').slice(1);
+show(TABS.includes(h) ? h : store.get('tab','quick'));
+
+/* On phones, multi-column tables become stacked cards labeled with their column names. */
+document.querySelectorAll('.tw').forEach(w=>{
+  const ths=[...w.querySelectorAll('thead th')].map(th=>th.textContent.trim()); if(!ths.length) return;
+  w.classList.add('cards');
+  w.querySelectorAll('tbody tr').forEach(tr=>[...tr.children].forEach((td,i)=>td.setAttribute('data-l', ths[i]||'')));
+});
+
+/* ---------- 2-hour timer ---------- */
+(function(){
+  const B=[['Pre-test',12],['Read the sheet',45],['Flashcards',20],['Mock midterm',35],['Final review',8]];
+  const total = B.reduce((s,b)=>s+b[1],0);
+  const btn=$('#qTimerBtn'), out=$('#qTimer'), pill=$('#qPill'), items=[...document.querySelectorAll('#qSteps li')];
+  let t0=store.get('qstart',null), iv=null;
+  function stop(msg){ if(iv){clearInterval(iv);iv=null;} t0=null; store.set('qstart',null); btn.textContent='Start 2-hour timer'; out.textContent=msg; pill.hidden=true; items.forEach(li=>li.classList.remove('now')); }
+  function tick(){
+    const m=(Date.now()-t0)/60000; let acc=0,k=0;
+    for(;k<B.length;k++){ if(m<acc+B[k][1]) break; acc+=B[k][1]; }
+    if(k>=B.length){ stop('Done. Go to sleep!'); return; }
+    items.forEach((li,i)=>li.classList.toggle('now',i===k));
+    const left=Math.ceil((acc+B[k][1]-m)*60), mm=Math.floor(left/60)+':'+String(left%60).padStart(2,'0');
+    out.textContent='Step '+(k+1)+' of 5: '+B[k][0]+' · '+mm+' left'; pill.textContent='Step '+(k+1)+': '+B[k][0]+' · '+mm; pill.hidden=false;
+  }
+  function start(){ btn.textContent='Stop timer'; tick(); iv=setInterval(tick,1000); }
+  btn.addEventListener('click',()=>{ if(iv){ stop('Timer stopped'); return; } t0=Date.now(); store.set('qstart',t0); start(); });
+  pill.addEventListener('click',()=>{ show('quick'); window.scrollTo(0,0); });
+  document.querySelectorAll('[data-panel="quick"] [data-go]').forEach(b=>b.addEventListener('click',()=>{ show(b.dataset.go); window.scrollTo(0,0); }));
+  if(t0 && Date.now()-t0 < total*60000) start(); else if(t0) stop('Not started');
+})();
+
+/* ---------- topics ---------- */
+const TOPICS = {
+  fall:     {u:1, name:'Rome to Charlemagne', sec:'s-fall', can:'Explain what changed after 476, the Franks and Clovis, Tours (732), and why Charlemagne\'s crowning in 800 mattered'},
+  feudal:   {u:1, name:'Feudalism & the Church', sec:'s-feudal', can:'Explain feudalism, the manor, the pyramid, tithes, excommunication, monks, and the Concordat of Worms'},
+  crusades: {u:1, name:'Crusades & Reconquista', sec:'s-crusades', can:'Give causes, key events (1095, 1099, 1187, 1204), effects, and the 1492 end of the Reconquista'},
+  late:     {u:1, name:'Magna Carta, Plague, War', sec:'s-late', can:'Explain the Magna Carta (1215), common law, the Black Death\'s effects, and the Hundred Years\' War'},
+  rise:     {u:2, name:'Rise of Islam', sec:'s-rise', can:'Tell Muhammad\'s story (570, 610, 622, 630, 632) and the Five Pillars with Arabic terms'},
+  spread:   {u:2, name:'Caliphs & Sunni/Shia', sec:'s-spread', can:'Name the four caliphs, explain the Sunni–Shia split and Karbala, why Islam spread, and dhimmi status'},
+  golden:   {u:2, name:'Golden Age & Mongols', sec:'s-golden', can:'Describe Baghdad, the House of Wisdom, Cordoba, travel tools, Jewish life, and the 1258 Mongol sack'},
+  ren:      {u:3, name:'Italian Renaissance', sec:'s-ren', can:'Explain why it began in Italy, the Medici, patrons, humanism, secularism, and perspective'},
+  figures:  {u:3, name:'Renaissance people', sec:'s-figures', can:'Match Leonardo, Michelangelo, Raphael, Botticelli, Dante, Petrarch, Machiavelli, Erasmus, More to their works'},
+  ref:      {u:3, name:'Reformation', sec:'s-ref', can:'Explain causes, Luther, Calvin, Henry VIII, Anabaptists, Augsburg, and the Council of Trent'},
+  explore:  {u:4, name:'Exploration & conquest', sec:'s-explore', can:'Explain motives, technology, the explorers, Tordesillas, and how Cortés and Pizarro won'},
+  exchange: {u:4, name:'Columbian Exchange', sec:'s-exchange', can:'Sort Old and New World items and explain effects, mercantilism, and encomienda'},
+  essay:    {u:0, name:'Big essays', sec:'s-essay', can:'Write a claim-evidence-explain essay that connects two or more units'}
+};
+const ticks = store.get('ticks', {});
+$('#topicList').innerHTML = Object.entries(TOPICS).map(([k,t]) =>
+  `<div class="topic"><input type="checkbox" id="tk-${k}" data-k="${k}" aria-label="I can do this: ${t.name}" ${ticks[k]?'checked':''}><a href="#${t.sec}" data-jump="${t.sec}"><b>${t.u?'Unit '+t.u+' · ':''}${t.name} →</b><span>${t.can}</span></a></div>`).join('');
+bindJumps($('#topicList'));
+$('#topicList').addEventListener('change', e => { const k = e.target.dataset.k; if(!k) return; ticks[k] = e.target.checked; store.set('ticks', ticks); });
+
+/* ---------- question banks ---------- */
+const PRE = [
+  {t:"fall", q:"What happened to Western Europe after Rome fell in 476?", o:["Trade and cities declined as people moved to farms","Trade boomed and new cities grew across Europe","A single emperor ruled all of Europe from Rome","Most people learned to read Greek and Latin"], a:0, ex:"Trade broke down, cities emptied, and Europe became rural, with learning kept mostly by the clergy."},
+  {t:"fall", q:"Why was Pope Leo III's crowning of Charlemagne in 800 important?", o:["It made the pope a political power over kings","It ended Christianity in the Frankish kingdom","It united the Roman and Byzantine churches","It handed control of Spain to the Muslims"], a:0, ex:"A pope naming an emperor suggested the pope stood above kings. It also angered the Byzantine emperor."},
+  {t:"feudal", q:"Under feudalism, what did a vassal give a lord in return for a fief?", o:["Loyalty and military service","Tithes paid to the parish","Ships for the Crusades","Grain from the royal manor"], a:0, ex:"Vassals pledged loyalty, about 40 days of military service a year, money, and advice."},
+  {t:"crusades", q:"Who called the First Crusade in 1095?", o:["Pope Urban II","King Richard I","Pope Leo III","Emperor Charles V"], a:0, ex:"Urban II answered the Byzantine emperor's call for help against the Seljuk Turks."},
+  {t:"late", q:"The Magna Carta (1215) is important because it…", o:["limited the power of the English king","ended the Hundred Years' War with France","gave serfs the right to own their own land","made the pope the ruler of England"], a:0, ex:"For the first time, the king had to obey the law: no new taxes without consent, and a fair trial."},
+  {t:"rise", q:"Muhammad's Hijra in 622 was his…", o:["flight from Mecca to Medina","pilgrimage from Medina to Mecca","conquest of the city of Jerusalem","first revelation in a mountain cave"], a:0, ex:"Rejected in Mecca, he moved to Medina. 622 is year 1 of the Islamic calendar."},
+  {t:"rise", q:"Which is NOT one of the Five Pillars of Islam?", o:["Visiting Jerusalem yearly","Fasting during Ramadan","Giving charity to the poor","Pilgrimage to Mecca"], a:0, ex:"The pillars are Shahada, Salat, Zakat, Sawm, and Hajj (to Mecca)."},
+  {t:"spread", q:"The Sunni–Shia split began over…", o:["who should lead after Muhammad","whether to fast during Ramadan","how to translate the Qur'an","where to build the Ka'aba"], a:0, ex:"Sunni accepted Abu Bakr; Shia believed leadership belonged to Ali."},
+  {t:"spread", q:"Dhimmis under Islamic rule were…", o:["Jews and Christians who paid the jizya","Muslim scholars who taught in mosques","soldiers who guarded the caliph's palace","merchants who led caravans to China"], a:0, ex:"\"People of the Book\" could keep their faith but paid the jizya and were not equal to Muslims."},
+  {t:"golden", q:"Baghdad's House of Wisdom was…", o:["a center for translation and learning","the palace where the caliphs lived and ruled","a fortress guarding the city's four gates","the main mosque used for Friday prayers"], a:0, ex:"Scholars translated Greek, Persian, and Indian works and advanced algebra, astronomy, and medicine."},
+  {t:"ren", q:"The Renaissance began in Italy partly because…", o:["its city-states were rich from trade","its kings banned the Catholic Church","it had no contact with the Muslim world","feudal lords controlled all its cities"], a:0, ex:"Wealthy trading cities like Florence and Venice could pay for art and learning."},
+  {t:"ren", q:"Humanism focused on…", o:["human potential and ancient learning","only salvation and life after death","the duties of serfs on the manor","obeying the pope without any question"], a:0, ex:"Humanists studied Greek and Roman texts and celebrated what people could achieve."},
+  {t:"figures", q:"Who wrote The Prince, advising that it is safer for a ruler to be feared than loved?", o:["Niccolò Machiavelli","Desiderius Erasmus","Lorenzo de' Medici","Thomas More of England"], a:0, ex:"Machiavelli's The Prince (1513) is a practical handbook on keeping power."},
+  {t:"ref", q:"Luther's 95 Theses (1517) mainly attacked…", o:["the sale of indulgences","the Five Pillars of Islam","the power of Parliament","the Council of Trent"], a:0, ex:"Luther objected to paying for forgiveness, along with the pope's power and Church wealth."},
+  {t:"ref", q:"Henry VIII broke with the Catholic Church mainly because…", o:["the pope refused to annul his marriage","he believed in Calvin's predestination","Luther convinced him to join the Lutherans","the Council of Trent banned English Bibles"], a:0, ex:"He wanted a male heir. It was personal and political, not theological."},
+  {t:"explore", q:"The Treaty of Tordesillas (1494)…", o:["split new lands for Spain and Portugal","ended the Hundred Years' War in France","gave England all of North America","made Columbus governor of Hispaniola"], a:0, ex:"Lands west of the line went to Spain and lands east to Portugal, which is why Brazil speaks Portuguese."},
+  {t:"explore", q:"Columbus's 1492 voyage was sponsored by…", o:["Ferdinand and Isabella","King Henry VII of England","Prince Henry of Portugal","the merchant city of Venice"], a:0, ex:"Spain backed him right after finishing the Reconquista."},
+  {t:"explore", q:"Cortés defeated the Aztec Empire largely because of…", o:["allies, smallpox, and steel weapons","a treaty signed with Moctezuma's son","help from the Portuguese navy","the Inca army attacking from the south"], a:0, ex:"Tlaxcalan allies, a smallpox epidemic, and Spanish weapons and horses."},
+  {t:"exchange", q:"Which came to the Americas from the Old World?", o:["Horses","Potatoes","Turkeys","Corn"], a:0, ex:"Potatoes, turkeys, and corn are all from the Americas."},
+  {t:"exchange", q:"What was the biggest cause of the Native American population collapse?", o:["Diseases like smallpox","Famine from failed potato crops","Volcanic eruptions in the Andes","Wars with invaders from Asia"], a:0, ex:"Native peoples had no immunity, and an estimated 80–95% died."}
+];
+const POST = [
+  {t:"fall", q:"The Battle of Tours (732) is important because…", o:["it stopped the Muslim advance into France","it made Charlemagne Emperor of the Romans","it ended the Western Roman Empire","it began the First Crusade"], a:0, ex:"Charles Martel's Franks halted Muslim expansion into Western Europe."},
+  {t:"feudal", q:"The Benedictine Rule required monks to take vows of…", o:["poverty, chastity, obedience","wealth, power, and loyalty","travel, preaching, and fasting","war, service, and tithes"], a:0, ex:"Benedict's rule (about 530) became the model for monasteries across Europe."},
+  {t:"feudal", q:"The Concordat of Worms (1122) settled a dispute over…", o:["who could appoint bishops","who owned the Papal States","the date of Easter","the right to tax serfs"], a:0, ex:"The lay investiture conflict: the Church grants spiritual authority, and the emperor grants fiefs."},
+  {t:"crusades", q:"What happened during the Fourth Crusade (1204)?", o:["Crusaders sacked Constantinople","Saladin retook the city of Jerusalem","Richard I made a treaty with Saladin","Crusaders captured Jerusalem for good"], a:0, ex:"Helping Venice, crusaders attacked the Christian Byzantine capital."},
+  {t:"late", q:"One effect of the Black Death was that…", o:["surviving serfs could demand higher wages","the Church gained prestige for stopping it","Europe's population doubled within ten years","feudal lords gained more power over serfs"], a:0, ex:"Labor shortages gave workers power, and the manor system crumbled."},
+  {t:"rise", q:"Muslims believe Muhammad descended from Abraham through…", o:["Ishmael","Isaac","Joseph","Jacob"], a:0, ex:"Jews trace descent through Isaac, Muslims through Ishmael."},
+  {t:"rise", q:"Why did the Quraysh of Mecca reject Muhammad at first?", o:["They feared for their idol trade","They were already Christians","They wanted Ali to be the prophet","They had never heard of God"], a:0, ex:"Mecca profited from pilgrims visiting the idols at the Ka'aba."},
+  {t:"spread", q:"Who was the first caliph after Muhammad?", o:["Abu Bakr, his father-in-law","Ali, his cousin and son-in-law","Uthman of the Umayyads","Husayn, son of Ali"], a:0, ex:"Abu Bakr (632–634); his supporters became the Sunni."},
+  {t:"spread", q:"The Battle of Karbala (680) matters to Shia Muslims because…", o:["Husayn, son of Ali, was killed there","Muhammad conquered Mecca there","the Mongols destroyed Baghdad there","Charles Martel defeated the Muslims"], a:0, ex:"Husayn's death made the Sunni–Shia split permanent."},
+  {t:"golden", q:"What happened to Baghdad in 1258?", o:["Mongols sacked it and burned its books","The Abbasids founded it as their new capital","Crusaders captured it on the way to Jerusalem","Saladin made it the capital of Egypt"], a:0, ex:"Books were thrown into the Tigris, ending the Abbasid Golden Age."},
+  {t:"ren", q:"Which family were the most famous patrons of Florence?", o:["The Medici","The Tudors","The Habsburgs","The Borgias"], a:0, ex:"Cosimo and Lorenzo de' Medici sponsored Botticelli, Michelangelo, and many others."},
+  {t:"ren", q:"Linear perspective is…", o:["a way to show depth with vanishing lines","a style of poetry written in the vernacular","the belief that humans are at the center","a way of keeping bank records"], a:0, ex:"Lines meet at a vanishing point to make a flat painting look three-dimensional."},
+  {t:"figures", q:"Who painted the ceiling of the Sistine Chapel?", o:["Michelangelo","Raphael","Botticelli","Leonardo da Vinci"], a:0, ex:"Michelangelo, 1508–1512, including the Creation of Adam."},
+  {t:"ref", q:"Calvin's belief in predestination means…", o:["God chose the saved before they were born","faith alone, not good works, saves a person","only adults who choose it should be baptized","the king, not the pope, should lead the church"], a:0, ex:"The other choices describe Luther, the Anabaptists, and Henry VIII."},
+  {t:"ref", q:"The main goal of the Council of Trent was to…", o:["answer Protestants and reform the Church","make Martin Luther the next pope of Rome","let each German prince choose a religion","translate the whole Bible into German"], a:0, ex:"Trent refuted Protestant ideas, clarified Catholic doctrine, and fixed abuses."},
+  {t:"explore", q:"Vasco da Gama (1498) was the first European to…", o:["sail around Africa to India","sail around the entire globe","land in the Caribbean islands","reach Brazil's coast for Portugal"], a:0, ex:"His route gave Portugal a sea path to Asian spices."},
+  {t:"explore", q:"Magellan's voyage (1519–1522) proved that…", o:["the globe was far bigger than thought","Asia could be reached by going around Africa","the Americas were part of Asia","the Earth was flat at its edges"], a:0, ex:"The first circumnavigation showed how huge the Pacific and the globe were."},
+  {t:"explore", q:"Pizarro conquered the Inca partly because…", o:["civil war and smallpox had weakened them","the Aztecs helped him march south to Cuzco","Moctezuma surrendered his empire","Portugal sent him ten thousand soldiers"], a:0, ex:"Atahualpa and Huáscar had fought a civil war, and smallpox struck first."},
+  {t:"exchange", q:"Mercantilism held that colonies should…", o:["enrich the home country","govern themselves freely","trade with any nation","pay no taxes at all"], a:0, ex:"Colonies supplied raw materials and bought the home country's goods."},
+  {t:"exchange", q:"The turkey is originally from…", o:["the Americas","Western Europe","North Africa","Central Asia"], a:0, ex:"A common trap: the turkey is a New World animal."}
+];
+
+const EXAM = [
+  {part:'I', title:'Multiple choice', blurb:'One best answer each. Five units of material, so pace yourself.', items:[
+    {type:'mc', t:"fall", q:"Clovis is important because he…", o:["became Christian and allied with the Church","defeated the Muslims at the Battle of Tours","was crowned Emperor of the Romans in 800","wrote the Benedictine Rule for monks"], a:0, ex:"His conversion (496) began the Frankish–Church partnership."},
+    {type:'mc', t:"fall", q:"Charlemagne sent missi dominici to…", o:["check on nobles and justice","copy manuscripts in monasteries","lead crusades to Jerusalem","collect tithes for the pope"], a:0, ex:"The \"lord's messengers\" inspected local rulers and heard complaints."},
+    {type:'mc', t:"feudal", q:"The manor system was…", o:["the lord-and-serf farming economy","a Church court for punishing heresy","a treaty between the pope and the emperor","a school founded by Charlemagne"], a:0, ex:"Lords gave land and protection; serfs farmed and paid part of their grain."},
+    {type:'mc', t:"feudal", q:"Excommunication meant a person was…", o:["cut off from the Church and its sacraments","sent on a crusade to win back the Holy Land","made a vassal of the king for forty days","given a fief and a title by the Church"], a:0, ex:"No sacraments or Christian burial, and others had to shun them."},
+    {type:'mc', t:"crusades", q:"Which was a long-term effect of the Crusades?", o:["More trade and a growing money economy","An end to all Christian–Muslim conflict","The reunion of the Eastern and Western churches","The immediate end of the Middle Ages"], a:0, ex:"Demand for Eastern goods grew, and money rents weakened serfdom."},
+    {type:'mc', t:"crusades", q:"The Reconquista ended in 1492 when…", o:["Spain captured Granada","Saladin retook Jerusalem","the Ottomans took Constantinople","Columbus reached the Bahamas"], a:0, ex:"Ferdinand and Isabella took the last Muslim kingdom in Spain."},
+    {type:'mc', t:"late", q:"English common law was based on…", o:["custom and court rulings","the Qur'an and Sharia","decrees of the pope","the Magna Carta alone"], a:0, ex:"Henry II's royal judges built law from custom, and it applied to all of England."},
+    {type:'mc', t:"late", q:"Joan of Arc is remembered for…", o:["leading France against the English","writing the Magna Carta for King John","calling the First Crusade in 1095","translating the Bible into English"], a:0, ex:"In 1429 she inspired French victories; she was burned and later made a saint."},
+    {type:'mc', t:"rise", q:"Before Islam, Mecca was important because it…", o:["was a trade and pilgrimage center","was the capital of the Byzantines","had no idols at the Ka'aba","was ruled by Christian kings"], a:0, ex:"Caravans and pilgrims visiting the Ka'aba made Mecca rich."},
+    {type:'mc', t:"rise", q:"The Qur'an is…", o:["the holy book of Islam, in Arabic","a collection of Christian prayers","the law code of the Byzantines","a history of the Abbasid caliphs"], a:0, ex:"Muhammad's revelations, collected in Arabic after his death."},
+    {type:'mc', t:"spread", q:"Whom did the Shia believe should have led first?", o:["Ali","Abu Bakr","Umar","Uthman"], a:0, ex:"Shia means \"party of Ali.\""},
+    {type:'mc', t:"spread", q:"Conquered non-Muslims who kept their faith paid the…", o:["jizya","tithe","zakat","hajj"], a:0, ex:"The jizya was the poll tax on dhimmis. Zakat is Muslim charity."},
+    {type:'mc', t:"golden", q:"Muslims learned to make paper from…", o:["Chinese captives","Byzantine monks","Roman engineers","Viking traders"], a:0, ex:"Chinese prisoners around 751 (Samarkand) taught the technique."},
+    {type:'mc', t:"golden", q:"Ibn Battuta is known as…", o:["a famous traveler and writer","the caliph who founded Baghdad","the general who won at Karbala","a Spanish king who took Granada"], a:0, ex:"He wrote about decades of journeys across the Muslim world."},
+    {type:'mc', t:"golden", q:"Cordoba in Muslim Spain was known for…", o:["its libraries and learning","being the capital of the Mongols","the 95 Theses posted on its church","its role in the Fourth Crusade"], a:0, ex:"It rivaled Baghdad, with lit streets and huge libraries."},
+    {type:'mc', t:"ren", q:"After 1453, Byzantine scholars fled to Italy, bringing…", o:["ancient Greek texts","the printing press from Germany","the first Arabic numerals","Calvin's ideas from Geneva"], a:0, ex:"Their Greek manuscripts fed the revival of classical learning."},
+    {type:'mc', t:"ren", q:"Patrons were…", o:["wealthy people who paid artists","priests who sold indulgences","peasants who worked the manor","monks who copied manuscripts"], a:0, ex:"For example, the Medici in Florence."},
+    {type:'mc', t:"figures", q:"Dante's Divine Comedy is notable for being written in…", o:["the vernacular Italian","classical church Latin","ancient Greek verse","French and English"], a:0, ex:"Writing in everyday Italian helped make it a literary language."},
+    {type:'mc', t:"figures", q:"Erasmus's In Praise of Folly…", o:["mocked Church corruption","told rulers to be feared","described an ideal island","told the story of Hell"], a:0, ex:"The others describe Machiavelli, Thomas More, and Dante."},
+    {type:'mc', t:"ref", q:"Jan Hus and John Wycliffe both taught that…", o:["the Bible outranks Church leaders","the pope should rule all kings","indulgences were a good idea","Latin should be the only language"], a:0, ex:"These early reformers paved the way for Luther."},
+    {type:'mc', t:"ref", q:"The Peace of Augsburg (1555) said that…", o:["each prince picked his state's faith","Luther must return to the Church","England would become Catholic again","Calvinism was the official faith"], a:0, ex:"Each ruler chose Catholic or Lutheran for his own state."},
+    {type:'mc', t:"ref", q:"Henry VIII's Act of Supremacy (1534)…", o:["made the king head of England's church","excommunicated Martin Luther and his followers","started the Council of Trent in Italy","gave John Calvin control of Geneva"], a:0, ex:"It created the Church of England with the monarch at its head."},
+    {type:'mc', t:"explore", q:"The caravel helped explorers because…", o:["mixed sails worked into the wind","it was powered by steam engines","it could carry a thousand people","it had an iron hull"], a:0, ex:"Lateen plus square sails, and a shallow hull for exploring coasts."},
+    {type:'mc', t:"exchange", q:"Which effect of the Columbian Exchange helped drive the slave trade?", o:["Sugar plantations needed workers","Potatoes caused famine in Ireland","Horses changed life on the Plains","Tobacco became popular in Europe"], a:0, ex:"As Native peoples died, plantation owners enslaved about 12 million Africans."},
+    {type:'mc', t:"exchange", q:"Bartolomé de las Casas was…", o:["a priest who defended Native peoples","a conquistador who conquered Peru","the first Spanish governor of Florida","a Portuguese navigator and mapmaker"], a:0, ex:"He condemned Spanish abuse of Native peoples."}
+  ]},
+  {part:'II', title:'Vocabulary', blurb:'Match each term to its definition. Each letter is used once.', items:[
+    {type:'match', t:"spread", q:"Units 1–2: choose the letter of the correct definition.",
+      defs:["Land granted by a lord to a vassal","A tenth of income paid to the Church","Being cut off from the Church and its sacraments","Law built from custom and court rulings","Muhammad's move from Mecca to Medina in 622","A successor to Muhammad as leader of Muslims","A protected non-Muslim under Islamic rule","The worldwide community of Muslims","The tax paid by protected non-Muslims","Belief in only one God"],
+      terms:[["Caliph",5],["Tithe",1],["Jizya",8],["Fief",0],["Monotheism",9],["Hijra",4],["Common law",3],["Dhimmi",6],["Ummah",7],["Excommunication",2]],
+      ex:"See the vocabulary table at the end of the study guide."},
+    {type:'match', t:"ref", q:"Units 3–4: choose the letter of the correct definition.",
+      defs:["Focus on human potential and classical learning","A wealthy sponsor of artists","The everyday language of a region","Lending money at interest","A pardon for sins sold by the Church","God decides in advance who is saved","Government run by religious leaders","A technique that creates the illusion of depth","Colonies exist to enrich the home country","Spanish system of forced Native labor"],
+      terms:[["Predestination",5],["Patron",1],["Encomienda",9],["Humanism",0],["Perspective",7],["Usury",3],["Theocracy",6],["Indulgence",4],["Vernacular",2],["Mercantilism",8]],
+      ex:"See the vocabulary table at the end of the study guide."}
+  ]},
+  {part:'III', title:'Sorting', blurb:'Sort each statement or item into the right group.', items:[
+    {type:'sort', t:"spread", q:"Sunni or Shia?", labels:[["S","Sunni"],["H","Shia"]],
+      items:[["Accepted Abu Bakr as the first caliph","S"],["Believe leadership belonged to Ali's family","H"],["Mourn Husayn's death at Karbala","H"],["The large majority of Muslims today","S"],["Accept all four Rightly Guided Caliphs","S"],["Reject the first three caliphs as rightful","H"]],
+      ex:"Shia = \"party of Ali.\" Sunni accepted the community's choice, Abu Bakr."},
+    {type:'sort', t:"ref", q:"Which reformer or group?", labels:[["L","Luther"],["C","Calvin"],["H","Henry VIII"],["T","Trent (Catholic)"]],
+      items:[["Salvation by faith alone","L"],["Predestination","C"],["The ruler heads the church","H"],["Good works matter too","T"],["Posted the 95 Theses","L"],["Geneva theocracy","C"],["Wanted an annulment","H"],["Scripture and tradition","T"]],
+      ex:"Review the comparison table in Section 10."},
+    {type:'sort', t:"exchange", q:"Where was each found before 1492?", labels:[["N","New World"],["O","Old World"]],
+      items:[["Potato","N"],["Horse","O"],["Turkey","N"],["Sugarcane","O"],["Cacao","N"],["Smallpox","O"],["Tomato","N"],["Wheat","O"]],
+      ex:"Turkey is New World. Sugarcane and smallpox came from the Old World."}
+  ]},
+  {part:'IV', title:'Short answer', blurb:'Answer in 3–5 complete sentences with names, dates, and places. After submitting, tick the key points you included.', items:[
+    {type:'sa', t:"feudal", q:"Why did feudalism develop, and how did feudalism and the manor system work?",
+      model:'After Charlemagne died, weak kings could not stop Viking, Magyar, and Muslim raids, so people turned to local lords for protection. Under feudalism, lords granted fiefs (land) to vassals, who pledged loyalty and about 40 days of military service a year. The manor was the economic side: lords gave serfs housing, land, and protection, and serfs farmed the land and gave part of their crops. Society formed a pyramid: king, nobles, knights, serfs.',
+      points:['Invasions and weak kings after Charlemagne','Fief granted for loyalty and military service','Manor: lord gives protection and land, serfs give labor and crops','Social pyramid / names the classes']},
+    {type:'sa', t:"crusades", q:"Explain the causes of the Crusades and two long-term effects.",
+      model:'In 1095 Pope Urban II called the First Crusade after the Byzantine emperor asked for help against the Seljuk Turks, promising forgiveness of sins to retake Jerusalem. Knights also sought land and adventure, and Italian merchants sought trade. The Crusades failed to hold Jerusalem (Saladin retook it in 1187), but they increased trade and the money economy, which weakened serfdom, strengthened kings, widened Europe\'s worldview (leading to exploration), and left lasting Christian–Muslim hatred.',
+      points:['Urban II, 1095, retake Jerusalem / Byzantine request','Another motive (land, wealth, trade, forgiveness)','First effect explained','Second effect explained']},
+    {type:'sa', t:"spread", q:"Why did Islam split into Sunni and Shia?",
+      model:'When Muhammad died in 632 without a named successor, Muslims disagreed about who should lead. Most chose Abu Bakr, his father-in-law, and became the Sunni. Others believed leadership belonged to Ali, Muhammad\'s cousin and son-in-law, and his descendants; they became the Shia and reject the first three caliphs. Ali was killed in 661, and his son Husayn was killed at Karbala in 680, which made the split permanent.',
+      points:['Disagreement over succession after 632','Sunni = Abu Bakr (majority)','Shia = Ali and his descendants','Karbala (680) / Husayn deepens the split']},
+    {type:'sa', t:"golden", q:"Describe two achievements of the Islamic Golden Age and what happened to Baghdad in 1258.",
+      model:'Baghdad, founded by the Abbasids in 762, was home to the House of Wisdom, where scholars translated Greek, Persian, and Indian works and advanced algebra, astronomy, and medicine. Muslims spread paper (learned from China), Arabic numerals, and travel tools like the astrolabe, and cities like Cordoba had huge libraries. In 1258 the Mongols sacked Baghdad, killed much of its population, and threw its books into the Tigris, ending the Abbasid Golden Age.',
+      points:['House of Wisdom / translation and science','A second achievement (paper, numerals, astrolabe, Cordoba)','Mongols sacked Baghdad in 1258','Libraries destroyed / end of the Abbasid Golden Age']},
+    {type:'sa', t:"ren", q:"Why did the Renaissance begin in Italy?",
+      model:'Italy\'s independent city-states, like Florence, Venice, and Genoa, grew rich from Mediterranean trade, much of it opened by the Crusades. Wealthy patrons such as the Medici, who ran Europe\'s leading bank in Florence, paid artists and scholars. Italians lived among Roman ruins, and after the Ottomans took Constantinople in 1453, Byzantine scholars fled to Italy with Greek texts. This wealth and access to classical learning sparked humanism.',
+      points:['Trade wealth of city-states','Patrons / the Medici','Roman heritage or Byzantine scholars after 1453','Connects to humanism or classical learning']},
+    {type:'sa', t:"ref", q:"What did Luther believe, and how did the Catholic Church respond in the Counter-Reformation?",
+      model:'In his 95 Theses (1517), Martin Luther attacked the sale of indulgences and Church corruption. He taught salvation by faith alone, that the Bible is the only authority, and that all believers are equal before God. He was excommunicated and declared an outlaw at the Diet of Worms (1521). The Catholic Church responded with the Council of Trent (1545–63), which rejected faith alone, upheld Scripture plus Church tradition, reaffirmed purgatory and transubstantiation, and reformed abuses like indulgence selling.',
+      points:['95 Theses (1517) against indulgences','Faith alone / Bible alone / equal before God','Excommunication or Diet of Worms','Council of Trent: what it reaffirmed and reformed']}
+  ]},
+  {part:'V', title:'Essay', blurb:'Choose ONE prompt. Plan for 3 minutes, then write a full paragraph or two.', items:[
+    {type:'sa', t:"essay", q:'<b>Choose one:</b><br>(A) Compare the Islamic world and Christian Europe during the Middle Ages. Which was more advanced, and why?<br>(B) Was the Black Death the most important turning point of the Middle Ages? Defend your answer.<br>(C) How did the Renaissance help cause the Protestant Reformation?',
+      model:'<b>(A) sample:</b> During the Early and High Middle Ages, the Islamic world was more advanced. Baghdad\'s House of Wisdom translated and advanced Greek science and algebra while literacy in Europe collapsed after Rome fell in 476, and Cordoba had lit streets and huge libraries while European towns were small. Europe later absorbed this knowledge through the Crusades and Spain, which helped spark the Renaissance. However, Europe preserved learning in monasteries and revived it under Charlemagne, and the Mongols destroyed Baghdad in 1258.<br><b>(C) sample:</b> Humanism taught people to question authority and read original texts; Erasmus mocked Church corruption, and the printing press spread Luther\'s 95 Theses (1517) across Germany. Luther\'s German Bible let ordinary people read Scripture. The result was a permanent split in Christianity (Peace of Augsburg, 1555), though earlier critics like Wycliffe and Hus show anger at the Church came first.',
+      points:['Clear claim that answers the prompt','First specific example with name and date','Second specific example with name and date','Explains long-term effects','Addresses the other side','Organized and in your own words']}
+  ]}
+];
+
+/* Shuffle answer choices with a fixed seed so the right answer isn't always in the same spot, and saved answers still line up after a reload. */
+function seeded(n){ let x = n % 233280; return ()=>{ x = (x*9301 + 49297) % 233280; return x/233280; }; }
+function mix(bank, base){
+  bank.forEach((it,k)=>{
+    if(!it.o) return;
+    const r = seeded(base + k*7919), idx = it.o.map((_,i)=>i);
+    for(let i=idx.length-1;i>0;i--){ const j=Math.floor(r()*(i+1)); [idx[i],idx[j]]=[idx[j],idx[i]]; }
+    it.o = idx.map(i=>it.o[i]); it.a = idx.indexOf(it.a);
+  });
+}
+mix(PRE, 111); mix(POST, 222); EXAM.forEach((p,pi)=>mix(p.items, 333 + pi*1000));
+
+/* ---------- rendering ---------- */
+function head(n, t){ const tp=TOPICS[t]; return `<div class="qh"><span class="qn">${n}</span><span class="tag">${tp.u?'Unit '+tp.u+' · ':''}${tp.name}</span></div>`; }
+function renderMC(item, n, name){
+  return `<div class="q" data-type="mc">${head(n,item.t)}<p class="stem">${item.q}</p>
+    <div class="opts">${item.o.map((o,i)=>`<label class="opt"><input type="radio" name="${name}" id="${name}-${i}" value="${i}"><span>${o}</span></label>`).join('')}</div><div class="fbx"></div></div>`;
+}
+function renderSA(item, n, name){
+  return `<div class="q" data-type="sa">${head(n,item.t)}<p class="stem">${item.q}</p><textarea id="${name}" aria-label="your answer"></textarea><div class="fbx"></div></div>`;
+}
+const L = 'ABCDEFGHIJ';
+function renderMatch(item, n, name){
+  return `<div class="q" data-type="match">${head(n,item.t)}<p class="stem">${item.q}</p>
+    <ol class="defs">${item.defs.map((d,i)=>`<li><b>${L[i]}</b> ${d}</li>`).join('')}</ol>
+    <div class="matchgrid">${item.terms.map(([term],i)=>`<label class="mrow" id="${name}-r${i}"><span>${term}</span><select id="${name}-${i}" aria-label="definition for ${term}"><option value="">—</option>${item.defs.map((_,j)=>`<option value="${j}">${L[j]}</option>`).join('')}</select></label>`).join('')}</div><div class="fbx"></div></div>`;
+}
+function renderSort(item, n, name){
+  return `<div class="q" data-type="sort">${head(n,item.t)}<p class="stem">${item.q}</p>
+    <div class="sortgrid${item.labels.length>2?' wide':''}">${item.items.map(([thing],i)=>`<div class="srow" id="${name}-r${i}"><span>${thing}</span><div class="seg">${item.labels.map(([code,label])=>`<label><input type="radio" name="${name}-${i}" value="${code}"><span>${label}</span></label>`).join('')}</div></div>`).join('')}</div><div class="fbx"></div></div>`;
+}
+
+/* pre/post */
+function setupTest(key, bank, qEl, subBtn, resetBtn, resEl){
+  qEl.innerHTML = bank.map((it,i)=>renderMC(it, String(i+1).padStart(2,'0'), key+'q'+i)).join('');
+  const saved = store.get(key+'-answers', null);
+  if(saved){ saved.forEach((v,i)=>{ if(v!==null){ const r = document.getElementById(key+'q'+i+'-'+v); if(r) r.checked = true; } }); }
+  qEl.addEventListener('change', ()=> store.set(key+'-answers', bank.map((_,i)=>{ const c = qEl.querySelector(`input[name="${key}q${i}"]:checked`); return c ? +c.value : null; })));
+  function grade(){
+    const cards = [...qEl.querySelectorAll('.q')]; let right = 0; const byT = {};
+    bank.forEach((it,i)=>{
+      const c = qEl.querySelector(`input[name="${key}q${i}"]:checked`); const pick = c ? +c.value : null; const ok = pick === it.a; if(ok) right++;
+      byT[it.t] = byT[it.t] || [0,0]; byT[it.t][1]++; if(ok) byT[it.t][0]++;
+      cards[i].querySelectorAll('.opt').forEach((o,j)=>{ o.classList.toggle('right', j===it.a); o.classList.toggle('wrong', j===pick && !ok); });
+      cards[i].querySelector('.fbx').innerHTML = `<div class="fb ${ok?'ok':'no'}"><b>${ok?'Correct':(pick===null?'Not answered':'Not quite')}</b>${it.ex}</div>`;
+    });
+    const res = {right, total:bank.length, byT}; store.set(key+'-result', res); showResult(key, res, resEl);
+  }
+  subBtn.addEventListener('click', ()=>{ grade(); jumpTo(resEl); });
+  resetBtn.addEventListener('click', ()=>{
+    store.set(key+'-answers', null); store.set(key+'-result', null);
+    qEl.querySelectorAll('input').forEach(i=>i.checked=false);
+    qEl.querySelectorAll('.opt').forEach(o=>o.classList.remove('right','wrong'));
+    qEl.querySelectorAll('.fbx').forEach(f=>f.innerHTML=''); resEl.innerHTML=''; window.scrollTo(0,0);
+  });
+  if(store.get(key+'-result', null) && saved) grade();
+}
+function pctColor(p){ return p>=.8 ? 'var(--good)' : p>=.5 ? 'var(--warn)' : 'var(--bad)'; }
+function topicBars(byT, asPct){
+  const order = Object.keys(TOPICS).filter(t=>byT[t]);
+  return `<div class="card stack" style="gap:12px"><h3>By topic</h3><div class="bars">${order.map(t=>{ const v=byT[t]; const p=v[1]?v[0]/v[1]:0; const tp=TOPICS[t]; return `<div class="brow"><a href="#${tp.sec}" data-jump="${tp.sec}">${tp.u?'U'+tp.u+' · ':''}${tp.name}</a><div class="track"><div class="fill" style="width:${Math.max(p*100,3)}%;background:${pctColor(p)}"></div></div><span class="pct">${asPct?Math.round(p*100)+'%':v[0]+'/'+v[1]}</span></div>`; }).join('')}</div></div>`;
+}
+function showResult(key, res, el){
+  const pct = res.right/res.total;
+  const other = key==='post' ? store.get('pre-result', null) : null;
+  const weak = Object.keys(TOPICS).filter(t=>res.byT[t] && res.byT[t][0]<res.byT[t][1]);
+  el.innerHTML = `<h2>${key==='pre'?'Pre-test':'Post-test'} results</h2>
+    <div class="score"><div class="s"><div class="v" style="color:${pctColor(pct)}">${res.right}/${res.total}</div><div class="l">${Math.round(pct*100)} % correct</div></div>
+    ${other ? `<div class="s"><div class="v">${other.right}/${other.total}</div><div class="l">Pre-test score</div></div><div class="s"><div class="v" style="color:${res.right>=other.right?'var(--good)':'var(--bad)'}">${res.right-other.right>=0?'+':''}${res.right-other.right}</div><div class="l">Change since the pre-test</div></div>` : ''}</div>
+    ${topicBars(res.byT, false)}
+    ${weak.length ? `<div class="fb info"><b>Study these first</b>${weak.map(t=>`<a href="#${TOPICS[t].sec}" data-jump="${TOPICS[t].sec}">${TOPICS[t].name}</a>`).join(' · ')}</div>` : `<div class="fb ok"><b>Perfect score</b>${key==='pre'?'Still read the guide. The real midterm will ask for written explanations too.':'Go take the mock midterm.'}</div>`}
+    <div class="row"><button class="btn" data-go="${key==='pre'?'guide':'exam'}">${key==='pre'?'Go to the study guide':'Go to the mock midterm'}</button></div>`;
+  bindJumps(el);
+  el.querySelector('[data-go]').addEventListener('click', e=>{ show(e.target.dataset.go); window.scrollTo(0,0); });
+}
+setupTest('pre', PRE, $('#preQ'), $('#preSubmit'), $('#preReset'), $('#preResult'));
+setupTest('post', POST, $('#postQ'), $('#postSubmit'), $('#postReset'), $('#postResult'));
+
+/* exam */
+(function(){
+  const el = $('#examQ'); let n = 0, html = ''; const flat = [];
+  EXAM.forEach(part=>{
+    html += `<div class="part-h"><span class="eyebrow">Part ${part.part}</span><h2>${part.title}</h2><p class="muted">${part.blurb}</p></div>`;
+    part.items.forEach(it=>{
+      n++; const name='ex'+n, num=String(n).padStart(2,'0'); flat.push({...it, name, part:part.part});
+      html += it.type==='mc' ? renderMC(it,num,name) : it.type==='match' ? renderMatch(it,num,name) : it.type==='sort' ? renderSort(it,num,name) : renderSA(it,num,name);
+    });
+  });
+  el.innerHTML = html;
+  const cards = [...el.querySelectorAll('.q')];
+
+  const saved = store.get('exam-answers', {});
+  flat.forEach(it=>{
+    const v = saved[it.name]; if(v===undefined || v===null) return;
+    if(it.type==='mc'){ const r=document.getElementById(it.name+'-'+v); if(r) r.checked=true; }
+    else if(it.type==='match'){ v.forEach((x,i)=>{ const s=document.getElementById(it.name+'-'+i); if(s && x!==null) s.value=x; }); }
+    else if(it.type==='sort'){ v.forEach((x,i)=>{ if(x){ const r=el.querySelector(`input[name="${it.name}-${i}"][value="${x}"]`); if(r) r.checked=true; } }); }
+    else { const i=document.getElementById(it.name); if(i) i.value=v; }
+  });
+  function save(){
+    const a = {};
+    flat.forEach(it=>{
+      if(it.type==='mc'){ const c=el.querySelector(`input[name="${it.name}"]:checked`); a[it.name]=c?+c.value:null; }
+      else if(it.type==='match'){ a[it.name]=it.terms.map((_,i)=>{ const s=document.getElementById(it.name+'-'+i).value; return s===''?null:s; }); }
+      else if(it.type==='sort'){ a[it.name]=it.items.map((_,i)=>{ const c=el.querySelector(`input[name="${it.name}-${i}"]:checked`); return c?c.value:null; }); }
+      else a[it.name]=document.getElementById(it.name).value;
+    });
+    store.set('exam-answers', a);
+  }
+  el.addEventListener('input', save);
+  el.addEventListener('change', e=>{ if(!e.target.closest('.points')) save(); });
+
+  const saTicks = store.get('exam-sa', {});
+  function grade(){
+    flat.forEach((it,i)=>{
+      const card = cards[i], fb = card.querySelector('.fbx');
+      if(it.type==='mc'){
+        const c=el.querySelector(`input[name="${it.name}"]:checked`); const pick=c?+c.value:null; const ok = pick===it.a; it.got=ok?1:0; it.max=1;
+        card.querySelectorAll('.opt').forEach((o,j)=>{ o.classList.toggle('right', j===it.a); o.classList.toggle('wrong', j===pick && !ok); });
+        fb.innerHTML = `<div class="fb ${ok?'ok':'no'}"><b>${ok?'Correct':(pick===null?'Not answered':'Not quite')}</b>${it.ex}</div>`;
+      } else if(it.type==='match'){
+        it.max = it.terms.length; it.got = 0; const misses = [];
+        it.terms.forEach(([term, ans], j)=>{
+          const v = document.getElementById(it.name+'-'+j).value; const ok = v!=='' && +v===ans; if(ok) it.got++; else misses.push(`${term} = ${L[ans]}`);
+          const row = document.getElementById(it.name+'-r'+j); row.classList.toggle('right', ok); row.classList.toggle('wrong', !ok);
+        });
+        fb.innerHTML = `<div class="fb ${misses.length?'no':'ok'}"><b>${it.got}/${it.max} correct</b>${misses.length?'Fix: '+misses.join(' · ')+'. ':''}${it.ex}</div>`;
+      } else if(it.type==='sort'){
+        it.max = it.items.length; it.got = 0; const misses = []; const lab = Object.fromEntries(it.labels);
+        it.items.forEach(([thing, ans], j)=>{
+          const c = el.querySelector(`input[name="${it.name}-${j}"]:checked`); const ok = c && c.value===ans; if(ok) it.got++; else misses.push(`${thing} (${lab[ans]})`);
+          const row = document.getElementById(it.name+'-r'+j); row.classList.toggle('right', !!ok); row.classList.toggle('wrong', !ok);
+        });
+        fb.innerHTML = `<div class="fb ${misses.length?'no':'ok'}"><b>${it.got}/${it.max} correct</b>${misses.length?'Missed: '+misses.join(' · ')+'. ':''}${it.ex}</div>`;
+      } else {
+        it.max = it.points.length; const t = saTicks[it.name] || [];
+        fb.innerHTML = `<div class="fb info"><b>Model answer</b>${it.model}<div class="points"><span class="eyebrow" style="margin-top:6px">Tick each key point your answer included</span>${it.points.map((p,j)=>`<label><input type="checkbox" id="${it.name}-pt${j}" data-q="${it.name}" data-j="${j}" ${t[j]?'checked':''}><span>${p}</span></label>`).join('')}</div></div>`;
+        it.got = it.points.filter((_,j)=>t[j]).length;
+      }
+    });
+    summary();
+  }
+  el.addEventListener('change', e=>{
+    const cb = e.target; if(!cb.dataset.q) return;
+    const arr = saTicks[cb.dataset.q] = saTicks[cb.dataset.q] || [];
+    arr[+cb.dataset.j] = cb.checked; store.set('exam-sa', saTicks);
+    const it = flat.find(f=>f.name===cb.dataset.q); it.got = it.points.filter((_,j)=>arr[j]).length; summary();
+  });
+  function summary(){
+    const parts = {}; let got=0, max=0; const byT = {};
+    flat.forEach(it=>{ parts[it.part]=parts[it.part]||[0,0]; parts[it.part][0]+=it.got; parts[it.part][1]+=it.max; got+=it.got; max+=it.max;
+      byT[it.t]=byT[it.t]||[0,0]; byT[it.t][0]+=it.got; byT[it.t][1]+=it.max; });
+    const pct = got/max, letter = pct>=.9?'A':pct>=.8?'B':pct>=.7?'C':pct>=.6?'D':'F';
+    const weak = Object.keys(TOPICS).filter(t=>byT[t] && byT[t][0]/byT[t][1]<.8).sort((a,b)=>byT[a][0]/byT[a][1]-byT[b][0]/byT[b][1]);
+    $('#examResult').innerHTML = `<h2>Exam results</h2>
+      <div class="score"><div class="s"><div class="v" style="color:${pctColor(pct)}">${Math.round(pct*100)} %</div><div class="l">${got} of ${max} points · about a ${letter}</div></div>
+      ${Object.entries(parts).map(([p,v])=>`<div class="s"><div class="v" style="font-size:26px">${v[0]}/${v[1]}</div><div class="l">Part ${p}</div></div>`).join('')}</div>
+      <p class="muted">Short answers and the essay count only after you tick their key points above.</p>
+      ${topicBars(byT, true)}
+      ${weak.length?`<div class="fb info"><b>Reread before the midterm</b>${weak.map(t=>`<a href="#${TOPICS[t].sec}" data-jump="${TOPICS[t].sec}">${TOPICS[t].name}</a>`).join(' · ')}</div>`:`<div class="fb ok"><b>You're ready</b>Do the 2-hour review the night before and get some sleep.</div>`}`;
+    bindJumps($('#examResult'));
+    store.set('exam-graded', true);
+  }
+  $('#examSubmit').addEventListener('click', ()=>{ grade(); stopTimer(); jumpTo($('#examResult')); });
+  $('#examReset').addEventListener('click', ()=>{
+    store.set('exam-answers', {}); store.set('exam-sa', {}); store.set('exam-graded', false);
+    Object.keys(saTicks).forEach(k=>delete saTicks[k]);
+    el.querySelectorAll('input[type=radio]').forEach(i=>i.checked=false);
+    el.querySelectorAll('textarea').forEach(i=>i.value='');
+    el.querySelectorAll('select').forEach(s=>s.value='');
+    el.querySelectorAll('.opt, .mrow, .srow').forEach(o=>o.classList.remove('right','wrong'));
+    el.querySelectorAll('.fbx').forEach(f=>f.innerHTML=''); $('#examResult').innerHTML=''; window.scrollTo(0,0);
+  });
+  if(store.get('exam-graded', false)) grade();
+
+  let t0=null, iv=null;
+  function stopTimer(){ if(iv){ clearInterval(iv); iv=null; $('#timerBtn').textContent='Start timer'; } }
+  $('#timerBtn').addEventListener('click', ()=>{
+    if(iv){ stopTimer(); return; }
+    t0 = Date.now(); $('#timerBtn').textContent='Stop timer';
+    iv = setInterval(()=>{ const s=Math.floor((Date.now()-t0)/1000); $('#timerOut').textContent = `${Math.floor(s/60)}:${String(s%60).padStart(2,'0')} elapsed · aim for under 75:00`; }, 1000);
+  });
+})();
+
+/* ---------- flashcards ---------- */
+const CARDS = [
+  ["fall","476","The Western Roman Empire falls, and the Middle Ages begin."],
+  ["fall","Early / High / Late Middle Ages","500–1000 / 1000–1300 / 1300–1500"],
+  ["fall","Three roots of medieval society","Roman classical heritage, the Roman Catholic Church, and Germanic customs."],
+  ["fall","Clovis","King of the Franks who converted to Christianity (496) and allied with the Church."],
+  ["fall","Battle of Tours (732)","Charles Martel's Franks stopped the Muslim advance into Western Europe."],
+  ["fall","Charlemagne","Frankish king (768–814) who reunited much of the old Roman Empire and revived learning."],
+  ["fall","Christmas Day, 800","Pope Leo III crowns Charlemagne Emperor of the Romans."],
+  ["fall","Missi dominici","\"Lord's messengers\" Charlemagne sent to check on local rulers."],
+  ["fall","Alcuin of York","Scholar who ran Charlemagne's palace school at Aachen."],
+  ["feudal","Feudalism","Lords grant fiefs to vassals in exchange for loyalty and military service."],
+  ["feudal","Why feudalism developed","Weak kings after Charlemagne couldn't stop Viking, Magyar, and Muslim invasions."],
+  ["feudal","Feudal pyramid (top to bottom)","King → Nobles/Lords → Knights → Peasants/Serfs"],
+  ["feudal","Manor system","Lord gives housing, land, protection; serfs farm and give part of their grain."],
+  ["feudal","Tithe","Tax of one-tenth of income paid to the Church."],
+  ["feudal","Benedictine Rule","Benedict's rules for monks (about 530): obedience, poverty, chastity."],
+  ["feudal","Excommunication vs. interdict","Cutting off one person vs. denying a whole region the sacraments."],
+  ["feudal","Lay investiture","Who appoints bishops? Henry IV vs. Gregory VII, settled by the Concordat of Worms (1122)."],
+  ["feudal","Papal supremacy","The pope's claim of authority over all kings and rulers."],
+  ["crusades","1095","Pope Urban II calls the First Crusade to retake Jerusalem."],
+  ["crusades","1099","Crusaders capture Jerusalem and massacre Muslims and Jews."],
+  ["crusades","Saladin","Muslim leader who retook Jerusalem in 1187 and later let Christian pilgrims visit."],
+  ["crusades","Fourth Crusade (1204)","Crusaders sacked Christian Constantinople to help Venice."],
+  ["crusades","Effects of the Crusades","More trade and money economy, stronger kings, wider worldview, Christian–Muslim hatred."],
+  ["crusades","Reconquista","Christian campaign to drive the Moors from Spain, ending with Granada in 1492."],
+  ["crusades","Inquisition","Church court to punish heresy; in Spain it targeted Jewish and Muslim converts."],
+  ["late","Magna Carta (1215)","Nobles forced King John to accept that the king must obey the law."],
+  ["late","Common law","Legal system based on custom and court rulings (Henry II)."],
+  ["late","Black Death (1347–51)","Bubonic plague from Asia, spread by fleas on rats; killed about 1/3 of Europe."],
+  ["late","How the plague ended feudalism","Labor shortages let serfs demand wages or leave the manor."],
+  ["late","Hundred Years' War","England vs. France, 1337–1453. Longbow, Joan of Arc, cannons."],
+  ["late","Joan of Arc","Teenage peasant who led French troops in 1429; burned and later made a saint."],
+  ["rise","Muhammad's birth","About 570, in Mecca, into the Banu Quraysh tribe."],
+  ["rise","First revelation","About 610: Muslims believe the angel Gabriel spoke to Muhammad in a cave."],
+  ["rise","Hijra (622)","Muhammad's flight from Mecca to Medina; year 1 of the Islamic calendar."],
+  ["rise","630","Muhammad conquers Mecca and destroys the idols at the Ka'aba."],
+  ["rise","Muhammad's descent","From Abraham through Ishmael."],
+  ["rise","Five Pillars","Shahada (faith), Salat (prayer), Zakat (alms), Sawm (fasting), Hajj (pilgrimage)."],
+  ["rise","Qur'an","The holy book of Islam, Muhammad's revelations in Arabic."],
+  ["rise","Ka'aba","The shrine in Mecca; before Islam it held about 360 idols."],
+  ["spread","Caliph","\"Deputy\": successor to Muhammad as leader of the Muslims."],
+  ["spread","Four Rightly Guided Caliphs","Abu Bakr, Umar, Uthman, Ali."],
+  ["spread","Sunni","Accepted Abu Bakr and the caliphs after him; the large majority."],
+  ["spread","Shia","\"Party of Ali\": leadership belonged to Ali and his descendants."],
+  ["spread","Battle of Karbala (680)","Husayn, son of Ali, is killed, making the split permanent."],
+  ["spread","Dhimmi","Protected non-Muslims (Jews, Christians) who paid the jizya."],
+  ["spread","Why Islam spread fast","Strong Bedouin armies, weak empires, tax incentives, a message of equality."],
+  ["golden","Baghdad","Founded 762 by the Abbasids; round city with 3 walls and 4 gates on the Tigris."],
+  ["golden","House of Wisdom","Baghdad center that translated and advanced Greek, Persian, and Indian learning."],
+  ["golden","Cordoba","Muslim Spain's great city: lit streets, huge libraries."],
+  ["golden","Paper","Learned from Chinese prisoners around 751; made books cheaper."],
+  ["golden","Ibn Battuta","Muslim traveler who wrote about decades of journeys."],
+  ["golden","Astrolabe","Instrument for finding position (latitude) from the sun or stars."],
+  ["golden","1258","The Mongols sack Baghdad and throw its books into the Tigris."],
+  ["golden","Granada, 1066","A mob massacres the city's Jews, including the vizier Yosef ibn Nagrela."],
+  ["ren","Renaissance","\"Rebirth\" of classical learning and art, starting in Italy around 1350."],
+  ["ren","Why Italy?","Rich trading city-states, Roman heritage, Byzantine scholars after 1453."],
+  ["ren","Medici","Florence's banking family and greatest patrons (Cosimo, Lorenzo the Magnificent)."],
+  ["ren","Humanism","Focus on human potential and classical learning."],
+  ["ren","Secularism","Focus on worldly matters rather than religion."],
+  ["ren","Patron","A wealthy sponsor of artists and scholars."],
+  ["ren","Linear perspective","Lines meeting at a vanishing point to create depth."],
+  ["ren","Usury","Lending money at interest, condemned by the Church."],
+  ["figures","Leonardo da Vinci","Mona Lisa, Last Supper, notebooks: the \"Renaissance man.\""],
+  ["figures","Michelangelo","Sistine Chapel ceiling, David, Pietà, dome of St. Peter's."],
+  ["figures","Raphael","School of Athens (Plato and Aristotle at the center)."],
+  ["figures","Botticelli","The Birth of Venus."],
+  ["figures","Dante","The Divine Comedy, written in vernacular Italian."],
+  ["figures","Petrarch","\"Father of Humanism\"; collected classical manuscripts."],
+  ["figures","Machiavelli","The Prince: \"safer to be feared than loved.\""],
+  ["figures","Erasmus","Dutch Christian humanist; In Praise of Folly mocked Church corruption."],
+  ["figures","Thomas More","English humanist who wrote Utopia."],
+  ["ref","Indulgence","A pardon for sins sold by the Church (Tetzel)."],
+  ["ref","Wycliffe and Hus","Early reformers: the Bible outranks Church leaders; Hus burned in 1415."],
+  ["ref","95 Theses (1517)","Luther's attack on indulgences, posted in Wittenberg."],
+  ["ref","Luther's three beliefs","Faith alone, the Bible alone, all people equal before God."],
+  ["ref","Diet of Worms (1521)","Luther refuses to recant and is declared an outlaw by Charles V."],
+  ["ref","Peace of Augsburg (1555)","Each German prince chooses Catholic or Lutheran for his state."],
+  ["ref","Henry VIII","Pope wouldn't annul his marriage, so the Act of Supremacy (1534) created the Church of England."],
+  ["ref","Calvin","Predestination; Geneva theocracy."],
+  ["ref","John Knox","Brought Calvinism to Scotland and founded the Presbyterians."],
+  ["ref","Anabaptists","Baptism only for adults who choose it."],
+  ["ref","Council of Trent","Counter-Reformation: refuted Protestant ideas, kept Scripture and tradition, reformed abuses."],
+  ["explore","God, Gold, Glory","Religion, wealth, fame: the motives for exploration."],
+  ["explore","Treaty of Tordesillas (1494)","Split new lands: Spain west, Portugal east."],
+  ["explore","Columbus","Sailed for Spain in 1492, landed October 12 at Guanahaní, thought he reached Asia."],
+  ["explore","Magellan","Spain, 1519–22; killed in the Philippines; Elcano finished the first circumnavigation."],
+  ["explore","Cortés","Conquered the Aztecs (1521) with allies, smallpox, and steel."],
+  ["explore","Pizarro","Conquered the Inca; captured Atahualpa at Cajamarca (1532)."],
+  ["exchange","Columbian Exchange","Transfer of plants, animals, people, and diseases between hemispheres after 1492."],
+  ["exchange","New World → Old World","Corn, potato, tomato, cacao, tobacco, turkey."],
+  ["exchange","Old World → New World","Horses, cattle, wheat, rice, sugar, coffee, bananas, smallpox."],
+  ["exchange","Mercantilism","Colonies exist to enrich the home country."],
+  ["exchange","Encomienda","Spanish system of forced Native labor and tribute."],
+  ["essay","Essay formula","Claim → two specific examples with dates → long-term effect → counterargument."]
+];
+(function(){
+  let unit = 0, deck = [], i = 0, done = 0; const fc = $('#fc');
+  const pool = () => CARDS.map((c,k)=>k).filter(k=>!unit || TOPICS[CARDS[k][0]].u===unit);
+  $('#fcUnits').innerHTML = ['All','Unit 1','Unit 2','Unit 3','Unit 4'].map((l,k)=>`<button class="btn sm ${k?'ghost':''}" data-u="${k}">${l}</button>`).join('');
+  $('#fcUnits').addEventListener('click', e=>{ const b=e.target.closest('[data-u]'); if(!b) return; unit=+b.dataset.u; $('#fcUnits').querySelectorAll('button').forEach(x=>x.classList.toggle('ghost', x!==b)); shuffle(); });
+  function shuffle(){ deck = pool(); for(let k=deck.length-1;k>0;k--){ const j=Math.floor(Math.random()*(k+1)); [deck[k],deck[j]]=[deck[j],deck[k]]; } i=0; done=0; draw(); }
+  function draw(){
+    fc.classList.remove('flip'); const size = pool().length;
+    if(i>=deck.length){ $('#fcTag').textContent='Round complete'; $('#fcFront').textContent='You got every card. Shuffle to go again.'; $('#fcBack').textContent=''; $('#fcCount').textContent=`${done} / ${size} learned`; return; }
+    const c = CARDS[deck[i]]; const tp = TOPICS[c[0]];
+    $('#fcTag').textContent = (tp.u?'Unit '+tp.u+' · ':'')+tp.name; $('#fcFront').innerHTML = c[1]; $('#fcBack').innerHTML = c[2];
+    $('#fcCount').textContent = `${done} / ${size} learned · ${deck.length - i} left`;
+  }
+  fc.addEventListener('click', ()=> fc.classList.toggle('flip'));
+  $('#fcGot').addEventListener('click', ()=>{ if(i<deck.length){ done++; i++; draw(); } });
+  $('#fcAgain').addEventListener('click', ()=>{ if(i<deck.length){ deck.push(deck[i]); i++; draw(); } });
+  $('#fcShuffle').addEventListener('click', shuffle);
+  shuffle();
+})();
+})();
+</script>
+</html>
